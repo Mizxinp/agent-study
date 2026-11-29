@@ -1,0 +1,1523 @@
+{
+  "hypotheses": {
+    "H1": {
+      "compiled_limit": 9999,
+      "default": {
+        "exception": null,
+        "exception_message": null,
+        "finish": "return",
+        "interrupts": [],
+        "last_ai_content": "Script exhausted.",
+        "last_ai_pending_calls": 0,
+        "last_message_type": "ai",
+        "last_model_tool_inputs": [
+          {
+            "call_id": "call-1-1",
+            "content": "tick",
+            "name": "tick",
+            "status": "success"
+          }
+        ],
+        "model_calls": 2,
+        "model_steps": [
+          1,
+          3
+        ],
+        "tick_steps": [
+          2
+        ],
+        "tool_executions": {
+          "book": 0,
+          "direct": 0,
+          "status": 0,
+          "tick": 1
+        },
+        "tool_results": [
+          {
+            "call_id": "call-1-1",
+            "content": "tick",
+            "name": "tick",
+            "status": "success"
+          }
+        ]
+      },
+      "override_cumulative": {
+        "exception": null,
+        "exception_message": null,
+        "finish": "return",
+        "interrupts": [],
+        "last_ai_content": "Script exhausted.",
+        "last_ai_pending_calls": 0,
+        "last_message_type": "ai",
+        "last_model_tool_inputs": [
+          {
+            "call_id": "call-3-1",
+            "content": "tick",
+            "name": "tick",
+            "status": "success"
+          }
+        ],
+        "model_calls": 4,
+        "model_steps": [
+          1,
+          3,
+          1,
+          3
+        ],
+        "tick_steps": [
+          2,
+          2
+        ],
+        "tool_executions": {
+          "book": 0,
+          "direct": 0,
+          "status": 0,
+          "tick": 2
+        },
+        "tool_results": [
+          {
+            "call_id": "call-3-1",
+            "content": "tick",
+            "name": "tick",
+            "status": "success"
+          }
+        ]
+      },
+      "runtime_limits": [
+        9999,
+        7
+      ]
+    },
+    "H2": {
+      "environment": null,
+      "exception": null,
+      "finish": "config_only",
+      "model_calls": 0,
+      "recursion_limit": 10007,
+      "tool_executions": {}
+    },
+    "H3": {
+      "exception": null,
+      "exception_message": null,
+      "finish": "return",
+      "interrupts": [],
+      "last_ai_content": "Script exhausted.",
+      "last_ai_pending_calls": 0,
+      "last_message_type": "ai",
+      "last_model_tool_inputs": [
+        {
+          "call_id": "call-1-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-2-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-3-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-4-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-5-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-6-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-7-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-8-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-9-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-10-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-11-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-12-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-13-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-14-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-15-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-16-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-17-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-18-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-19-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-20-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-21-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-22-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-23-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-24-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-25-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-26-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-27-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-28-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-29-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-30-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-31-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-32-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-33-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-34-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-35-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-36-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-37-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-38-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-39-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-40-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-41-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        }
+      ],
+      "model_calls": 42,
+      "model_steps": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61,
+        63,
+        65,
+        67,
+        69,
+        71,
+        73,
+        75,
+        77,
+        79,
+        81,
+        83
+      ],
+      "recursion_limit": 90,
+      "tick_steps": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76,
+        78,
+        80,
+        82
+      ],
+      "tool_executions": {
+        "book": 0,
+        "direct": 0,
+        "status": 0,
+        "tick": 41
+      },
+      "tool_results": [
+        {
+          "call_id": "call-1-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-2-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-3-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-4-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-5-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-6-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-7-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-8-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-9-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-10-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-11-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-12-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-13-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-14-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-15-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-16-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-17-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-18-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-19-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-20-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-21-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-22-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-23-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-24-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-25-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-26-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-27-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-28-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-29-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-30-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-31-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-32-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-33-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-34-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-35-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-36-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-37-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-38-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-39-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-40-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-41-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        }
+      ]
+    },
+    "H4": {
+      "exception": "GraphRecursionError",
+      "exception_message": "Recursion limit of 8 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT",
+      "finish": "exception",
+      "interrupts": [],
+      "last_ai_content": null,
+      "last_ai_pending_calls": null,
+      "last_message_type": null,
+      "last_model_tool_inputs": [
+        {
+          "call_id": "call-1-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-2-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-3-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        }
+      ],
+      "model_calls": 4,
+      "model_steps": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "recursion_limit": 8,
+      "tick_steps": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "tool_executions": {
+        "book": 0,
+        "direct": 0,
+        "status": 0,
+        "tick": 4
+      },
+      "tool_results": []
+    },
+    "H5a": {
+      "default_behavior": "end",
+      "exception": null,
+      "exception_message": null,
+      "finish": "return",
+      "interrupts": [],
+      "last_ai_content": "Model call limits exceeded: run limit (5/5)",
+      "last_ai_pending_calls": 0,
+      "last_message_type": "ai",
+      "last_model_tool_inputs": [
+        {
+          "call_id": "call-1-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-2-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-3-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-4-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        }
+      ],
+      "model_calls": 5,
+      "model_steps": [
+        2,
+        6,
+        10,
+        14,
+        18
+      ],
+      "tick_steps": [
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "tool_executions": {
+        "book": 0,
+        "direct": 0,
+        "status": 0,
+        "tick": 5
+      },
+      "tool_results": [
+        {
+          "call_id": "call-1-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-2-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-3-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-4-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-5-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        }
+      ]
+    },
+    "H5b": {
+      "default_behavior": "end",
+      "exception": "ModelCallLimitExceededError",
+      "exception_message": "Model call limits exceeded: run limit (5/5)",
+      "finish": "exception",
+      "interrupts": [],
+      "last_ai_content": null,
+      "last_ai_pending_calls": null,
+      "last_message_type": null,
+      "last_model_tool_inputs": [
+        {
+          "call_id": "call-1-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-2-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-3-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-4-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        }
+      ],
+      "model_calls": 5,
+      "model_steps": [
+        2,
+        6,
+        10,
+        14,
+        18
+      ],
+      "tick_steps": [
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "tool_executions": {
+        "book": 0,
+        "direct": 0,
+        "status": 0,
+        "tick": 5
+      },
+      "tool_results": []
+    },
+    "H6": {
+      "default_behavior": "continue",
+      "exception": "ValueError",
+      "exception_message": "At least one limit must be specified (thread_limit or run_limit)",
+      "finish": "constructor_exception",
+      "interrupts": [],
+      "last_ai_content": null,
+      "last_ai_pending_calls": null,
+      "last_message_type": null,
+      "last_model_tool_inputs": [],
+      "model_calls": 0,
+      "model_steps": [],
+      "tick_steps": [],
+      "tool_executions": {
+        "book": 0,
+        "direct": 0,
+        "status": 0,
+        "tick": 0
+      },
+      "tool_results": []
+    },
+    "H6a": {
+      "exception": null,
+      "exception_message": null,
+      "finish": "return",
+      "interrupts": [],
+      "last_ai_content": "Script exhausted.",
+      "last_ai_pending_calls": 0,
+      "last_message_type": "ai",
+      "last_model_tool_inputs": [
+        {
+          "call_id": "call-1-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-2-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-3-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-4-1",
+          "content": "Tool call limit exceeded. Do not make additional tool calls.",
+          "name": "tick",
+          "status": "error"
+        }
+      ],
+      "model_calls": 5,
+      "model_steps": [
+        1,
+        4,
+        7,
+        10,
+        12
+      ],
+      "tick_steps": [
+        3,
+        6,
+        9
+      ],
+      "tool_executions": {
+        "book": 0,
+        "direct": 0,
+        "status": 0,
+        "tick": 3
+      },
+      "tool_results": [
+        {
+          "call_id": "call-1-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-2-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-3-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-4-1",
+          "content": "Tool call limit exceeded. Do not make additional tool calls.",
+          "name": "tick",
+          "status": "error"
+        }
+      ]
+    },
+    "H6b": {
+      "exception": null,
+      "exception_message": null,
+      "finish": "return",
+      "interrupts": [],
+      "last_ai_content": "'tick' tool call limit reached: run limit exceeded (4/3 calls).",
+      "last_ai_pending_calls": 0,
+      "last_message_type": "ai",
+      "last_model_tool_inputs": [
+        {
+          "call_id": "call-1-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-2-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-3-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        }
+      ],
+      "model_calls": 4,
+      "model_steps": [
+        1,
+        4,
+        7,
+        10
+      ],
+      "tick_steps": [
+        3,
+        6,
+        9
+      ],
+      "tool_executions": {
+        "book": 0,
+        "direct": 0,
+        "status": 0,
+        "tick": 3
+      },
+      "tool_results": [
+        {
+          "call_id": "call-1-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-2-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-3-1",
+          "content": "tick",
+          "name": "tick",
+          "status": "success"
+        },
+        {
+          "call_id": "call-4-1",
+          "content": "Tool call limit exceeded. Do not call 'tick' again.",
+          "name": "tick",
+          "status": "error"
+        },
+        {
+          "call_id": "call-4-2",
+          "content": "Execution stopped before this tool call could run because another tool call in the same batch exceeded the limit.",
+          "name": "status",
+          "status": "error"
+        }
+      ]
+    },
+    "H7a": {
+      "initial": {
+        "exception": null,
+        "exception_message": null,
+        "finish": "interrupt",
+        "interrupts": [
+          {
+            "has_response_schema": false,
+            "payload": {
+              "action_requests": [
+                {
+                  "args": {},
+                  "description": "Tool execution requires approval\n\nTool: book\nArgs: {}",
+                  "name": "book"
+                }
+              ],
+              "review_configs": [
+                {
+                  "action_name": "book",
+                  "allowed_decisions": [
+                    "approve",
+                    "edit",
+                    "reject",
+                    "respond"
+                  ]
+                }
+              ]
+            },
+            "type": "Interrupt"
+          }
+        ],
+        "last_ai_content": "",
+        "last_ai_pending_calls": 2,
+        "last_message_type": "ai",
+        "last_model_tool_inputs": [],
+        "model_calls": 1,
+        "model_steps": [
+          1
+        ],
+        "tick_steps": [],
+        "tool_executions": {
+          "book": 0,
+          "direct": 0,
+          "status": 0,
+          "tick": 0
+        },
+        "tool_results": []
+      },
+      "resume": {
+        "exception": "RuntimeError",
+        "exception_message": "Cannot use Command(resume=...) without checkpointer",
+        "finish": "exception",
+        "interrupts": [],
+        "last_ai_content": null,
+        "last_ai_pending_calls": null,
+        "last_message_type": null,
+        "last_model_tool_inputs": [],
+        "model_calls": 1,
+        "model_steps": [
+          1
+        ],
+        "tick_steps": [],
+        "tool_executions": {
+          "book": 0,
+          "direct": 0,
+          "status": 0,
+          "tick": 0
+        },
+        "tool_results": []
+      }
+    },
+    "H7b": {
+      "exception": null,
+      "exception_message": null,
+      "finish": "interrupt",
+      "interrupts": [
+        {
+          "has_response_schema": false,
+          "payload": {
+            "action_requests": [
+              {
+                "args": {},
+                "description": "Tool execution requires approval\n\nTool: book\nArgs: {}",
+                "name": "book"
+              }
+            ],
+            "review_configs": [
+              {
+                "action_name": "book",
+                "allowed_decisions": [
+                  "approve",
+                  "edit",
+                  "reject",
+                  "respond"
+                ]
+              }
+            ]
+          },
+          "type": "Interrupt"
+        }
+      ],
+      "last_ai_content": "",
+      "last_ai_pending_calls": 2,
+      "last_message_type": "ai",
+      "last_model_tool_inputs": [],
+      "model_calls": 1,
+      "model_steps": [
+        1
+      ],
+      "tick_steps": [],
+      "tool_executions": {
+        "book": 0,
+        "direct": 0,
+        "status": 0,
+        "tick": 0
+      },
+      "tool_results": []
+    },
+    "H7c": {
+      "exception": null,
+      "exception_message": null,
+      "finish": "return",
+      "interrupts": [],
+      "last_ai_content": "Script exhausted.",
+      "last_ai_pending_calls": 0,
+      "last_message_type": "ai",
+      "last_model_tool_inputs": [
+        {
+          "call_id": "call-1-1",
+          "content": "booked",
+          "name": "book",
+          "status": "success"
+        },
+        {
+          "call_id": "call-1-2",
+          "content": "ready",
+          "name": "status",
+          "status": "success"
+        }
+      ],
+      "model_calls": 2,
+      "model_steps": [
+        1,
+        4
+      ],
+      "tick_steps": [],
+      "tool_executions": {
+        "book": 1,
+        "direct": 0,
+        "status": 1,
+        "tick": 0
+      },
+      "tool_results": [
+        {
+          "call_id": "call-1-1",
+          "content": "booked",
+          "name": "book",
+          "status": "success"
+        },
+        {
+          "call_id": "call-1-2",
+          "content": "ready",
+          "name": "status",
+          "status": "success"
+        }
+      ]
+    },
+    "H7d": {
+      "initial": {
+        "exception": null,
+        "exception_message": null,
+        "finish": "interrupt",
+        "interrupts": [
+          {
+            "has_response_schema": false,
+            "payload": {
+              "action_requests": [
+                {
+                  "args": {},
+                  "description": "Tool execution requires approval\n\nTool: book\nArgs: {}",
+                  "name": "book"
+                }
+              ],
+              "review_configs": [
+                {
+                  "action_name": "book",
+                  "allowed_decisions": [
+                    "approve",
+                    "edit",
+                    "reject",
+                    "respond"
+                  ]
+                }
+              ]
+            },
+            "type": "Interrupt"
+          }
+        ],
+        "last_ai_content": "",
+        "last_ai_pending_calls": 2,
+        "last_message_type": "ai",
+        "last_model_tool_inputs": [],
+        "model_calls": 1,
+        "model_steps": [
+          1
+        ],
+        "tick_steps": [],
+        "tool_executions": {
+          "book": 0,
+          "direct": 0,
+          "status": 0,
+          "tick": 0
+        },
+        "tool_results": []
+      },
+      "resume": {
+        "exception": null,
+        "exception_message": null,
+        "finish": "return",
+        "interrupts": [],
+        "last_ai_content": "Script exhausted.",
+        "last_ai_pending_calls": 0,
+        "last_message_type": "ai",
+        "last_model_tool_inputs": [
+          {
+            "call_id": "call-1-1",
+            "content": "User rejected the tool call for `book` with reason: Booking denied by reviewer.",
+            "name": "book",
+            "status": "error"
+          },
+          {
+            "call_id": "call-1-2",
+            "content": "ready",
+            "name": "status",
+            "status": "success"
+          }
+        ],
+        "model_calls": 2,
+        "model_steps": [
+          1,
+          4
+        ],
+        "tick_steps": [],
+        "tool_executions": {
+          "book": 0,
+          "direct": 0,
+          "status": 1,
+          "tick": 0
+        },
+        "tool_results": [
+          {
+            "call_id": "call-1-1",
+            "content": "User rejected the tool call for `book` with reason: Booking denied by reviewer.",
+            "name": "book",
+            "status": "error"
+          },
+          {
+            "call_id": "call-1-2",
+            "content": "ready",
+            "name": "status",
+            "status": "success"
+          }
+        ]
+      }
+    },
+    "H7e": {
+      "initial": {
+        "exception": null,
+        "exception_message": null,
+        "finish": "interrupt",
+        "interrupts": [
+          {
+            "has_response_schema": true,
+            "payload": {
+              "args": {},
+              "description": "Tool execution requires approval\n\nTool: book\nArgs: {}",
+              "name": "book",
+              "tool_call_id": "call-1-1",
+              "type": "tool_approval"
+            },
+            "type": "Interrupt"
+          }
+        ],
+        "last_ai_content": null,
+        "last_ai_pending_calls": null,
+        "last_message_type": "tool",
+        "last_model_tool_inputs": [],
+        "model_calls": 1,
+        "model_steps": [
+          1
+        ],
+        "tick_steps": [],
+        "tool_executions": {
+          "book": 0,
+          "direct": 0,
+          "status": 1,
+          "tick": 0
+        },
+        "tool_results": [
+          {
+            "call_id": "call-1-2",
+            "content": "ready",
+            "name": "status",
+            "status": "success"
+          }
+        ]
+      },
+      "resume": {
+        "exception": null,
+        "exception_message": null,
+        "finish": "return",
+        "interrupts": [],
+        "last_ai_content": "Script exhausted.",
+        "last_ai_pending_calls": 0,
+        "last_message_type": "ai",
+        "last_model_tool_inputs": [
+          {
+            "call_id": "call-1-1",
+            "content": "booked",
+            "name": "book",
+            "status": "success"
+          },
+          {
+            "call_id": "call-1-2",
+            "content": "ready",
+            "name": "status",
+            "status": "success"
+          }
+        ],
+        "model_calls": 2,
+        "model_steps": [
+          1,
+          4
+        ],
+        "tick_steps": [],
+        "tool_executions": {
+          "book": 1,
+          "direct": 0,
+          "status": 1,
+          "tick": 0
+        },
+        "tool_results": [
+          {
+            "call_id": "call-1-1",
+            "content": "booked",
+            "name": "book",
+            "status": "success"
+          },
+          {
+            "call_id": "call-1-2",
+            "content": "ready",
+            "name": "status",
+            "status": "success"
+          }
+        ]
+      }
+    },
+    "H8": {
+      "mixed": {
+        "exception": null,
+        "exception_message": null,
+        "finish": "return",
+        "interrupts": [],
+        "last_ai_content": "Script exhausted.",
+        "last_ai_pending_calls": 0,
+        "last_message_type": "ai",
+        "last_model_tool_inputs": [
+          {
+            "call_id": "call-1-1",
+            "content": "direct result",
+            "name": "direct",
+            "status": "success"
+          },
+          {
+            "call_id": "call-1-2",
+            "content": "ready",
+            "name": "status",
+            "status": "success"
+          }
+        ],
+        "model_calls": 2,
+        "model_steps": [
+          1,
+          3
+        ],
+        "tick_steps": [],
+        "tool_executions": {
+          "book": 0,
+          "direct": 1,
+          "status": 1,
+          "tick": 0
+        },
+        "tool_results": [
+          {
+            "call_id": "call-1-1",
+            "content": "direct result",
+            "name": "direct",
+            "status": "success"
+          },
+          {
+            "call_id": "call-1-2",
+            "content": "ready",
+            "name": "status",
+            "status": "success"
+          }
+        ]
+      },
+      "single": {
+        "exception": null,
+        "exception_message": null,
+        "finish": "return",
+        "interrupts": [],
+        "last_ai_content": null,
+        "last_ai_pending_calls": null,
+        "last_message_type": "tool",
+        "last_model_tool_inputs": [],
+        "model_calls": 1,
+        "model_steps": [
+          1
+        ],
+        "tick_steps": [],
+        "tool_executions": {
+          "book": 0,
+          "direct": 1,
+          "status": 0,
+          "tick": 0
+        },
+        "tool_results": [
+          {
+            "call_id": "call-1-1",
+            "content": "direct result",
+            "name": "direct",
+            "status": "success"
+          }
+        ]
+      }
+    }
+  },
+  "python": "3.13.5",
+  "versions": {
+    "langchain": "1.5.2",
+    "langchain-core": "1.8.5",
+    "langgraph": "1.2.24",
+    "langgraph-checkpoint": "4.3.2",
+    "langgraph-prebuilt": "1.1.3",
+    "pytest": "8.4.2"
+  }
+}
