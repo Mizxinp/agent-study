@@ -1,0 +1,207 @@
+{
+  "H1a" : {
+    "modelCalls" : 41,
+    "counts" : {
+      "tick" : 40
+    },
+    "generationCount" : 1,
+    "finishReason" : "toolCallLimitExceeded",
+    "generationText" : "Tool call limit (40) exceeded for tool 'tick'. No further calls to this tool are allowed in this turn.",
+    "responseCount" : 1,
+    "callerException" : null,
+    "lastRequestedTool" : "tick",
+    "lastPromptToolResults" : 40,
+    "modelSawLimitError" : false,
+    "managerProbeException" : {
+      "type" : "org.springframework.ai.model.tool.ToolCallLimitExceededException",
+      "message" : "Tool call limit (40) exceeded for tool 'tick'"
+    },
+    "countsAfterManagerProbe" : {
+      "tick" : 40
+    }
+  },
+  "H1b" : {
+    "modelCalls" : 41,
+    "counts" : {
+      "tick" : 40
+    },
+    "generationCount" : 1,
+    "finishReason" : "toolCallLimitExceeded",
+    "generationText" : "Tool call limit (40) exceeded for tool 'tick'. No further calls to this tool are allowed in this turn.",
+    "responseCount" : 1,
+    "callerException" : null,
+    "lastRequestedTool" : "tick",
+    "lastPromptToolResults" : 40,
+    "modelSawLimitError" : false,
+    "managerProbeException" : {
+      "type" : "org.springframework.ai.model.tool.ToolCallLimitExceededException",
+      "message" : "Tool call limit (40) exceeded for tool 'tick'"
+    },
+    "countsAfterManagerProbe" : {
+      "tick" : 40
+    }
+  },
+  "H2" : {
+    "modelCalls" : 151,
+    "counts" : {
+      "tickA" : 30,
+      "tickB" : 30,
+      "tickC" : 30,
+      "tickD" : 30,
+      "tickE" : 30
+    },
+    "generationCount" : 1,
+    "finishReason" : "toolCallLimitExceeded",
+    "generationText" : "Total tool call limit (150) exceeded for this turn. No further tool calls are allowed.",
+    "responseCount" : 1,
+    "callerException" : null,
+    "lastRequestedTool" : "tickA",
+    "lastPromptToolResults" : 150,
+    "modelSawLimitError" : false,
+    "managerProbeException" : {
+      "type" : "org.springframework.ai.model.tool.ToolCallLimitExceededException",
+      "message" : "Total tool call limit (150) exceeded for this turn"
+    },
+    "countsAfterManagerProbe" : {
+      "tickA" : 30,
+      "tickB" : 30,
+      "tickC" : 30,
+      "tickD" : 30,
+      "tickE" : 30
+    }
+  },
+  "H3b" : {
+    "modelCalls" : 3,
+    "counts" : {
+      "tick" : 1
+    },
+    "generationCount" : 1,
+    "finishReason" : "stop",
+    "generationText" : "Script finished",
+    "lastToolResults" : [ {
+      "id" : "1-tick",
+      "name" : "tick",
+      "responseData" : "\"tick ran\""
+    }, {
+      "id" : "2-tick",
+      "name" : "tick",
+      "responseData" : "Tool call limit (1) exceeded for tool 'tick'. No further calls to this tool are allowed in this turn."
+    } ],
+    "modelSawLimitError" : true
+  },
+  "H4" : {
+    "modelCalls" : 46,
+    "counts" : {
+      "tick" : 45
+    },
+    "generationCount" : 1,
+    "finishReason" : "stop",
+    "generationText" : "Script finished",
+    "executedToolSteps" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45 ],
+    "toolResultsSeenPerModelCall" : [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45 ]
+  },
+  "H5a" : {
+    "modelCalls" : 1,
+    "counts" : {
+      "book" : 0,
+      "status" : 0
+    },
+    "generationCount" : 1,
+    "finishReason" : "tool_calls",
+    "generationText" : "",
+    "batchKeys" : [ "1-status", "1-book" ],
+    "awaitingKeys" : [ "1-book" ]
+  },
+  "H5b" : {
+    "modelCalls" : 2,
+    "counts" : {
+      "book" : 1,
+      "status" : 1
+    },
+    "generationCount" : 1,
+    "finishReason" : "stop",
+    "generationText" : "Script finished",
+    "beforeDecision" : {
+      "book" : 0,
+      "status" : 0
+    },
+    "afterDecision" : {
+      "book" : 1,
+      "status" : 1
+    },
+    "resumedModelToolResults" : [ {
+      "id" : "1-status",
+      "name" : "status",
+      "responseData" : "\"status ran\""
+    }, {
+      "id" : "1-book",
+      "name" : "book",
+      "responseData" : "\"book ran\""
+    } ]
+  },
+  "H5c" : {
+    "modelCalls" : 2,
+    "counts" : {
+      "book" : 0,
+      "status" : 1
+    },
+    "generationCount" : 1,
+    "finishReason" : "stop",
+    "generationText" : "Script finished",
+    "beforeDecision" : {
+      "book" : 0,
+      "status" : 0
+    },
+    "afterDecision" : {
+      "book" : 0,
+      "status" : 1
+    },
+    "resumedModelToolResults" : [ {
+      "id" : "1-status",
+      "name" : "status",
+      "responseData" : "\"status ran\""
+    }, {
+      "id" : "1-book",
+      "name" : "book",
+      "responseData" : "The user did not allow this tool call."
+    } ]
+  },
+  "H6a" : {
+    "modelCalls" : 1,
+    "counts" : {
+      "direct" : 1,
+      "status" : 0
+    },
+    "generationCount" : 1,
+    "finishReason" : "returnDirect",
+    "generationText" : "\"direct ran\"",
+    "lastModelToolResults" : [ ]
+  },
+  "H6b" : {
+    "modelCalls" : 2,
+    "counts" : {
+      "direct" : 1,
+      "status" : 1
+    },
+    "generationCount" : 1,
+    "finishReason" : "stop",
+    "generationText" : "Script finished",
+    "lastModelToolResults" : [ {
+      "id" : "1-direct",
+      "name" : "direct",
+      "responseData" : "\"direct ran\""
+    }, {
+      "id" : "1-status",
+      "name" : "status",
+      "responseData" : "\"status ran\""
+    } ]
+  },
+  "H7" : {
+    "callerException" : {
+      "type" : "java.lang.IllegalStateException",
+      "message" : "At most one ToolAdvisor is allowed in the advisor chain, but found 2: [Tool Calling Advisor (order=-2147483348), Tool Calling Advisor (order=-2147483348)]"
+    },
+    "modelCalls" : 0,
+    "phase" : "firstCall"
+  }
+}

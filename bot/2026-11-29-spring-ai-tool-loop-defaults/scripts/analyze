@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+import json
+from pathlib import Path
+
+RESULTS = Path(__file__).resolve().parents[1] / "results"
+PAUSED = {"book": 0, "status": 0}
+LIMIT_EXCEPTION = "org.springframework.ai.model.tool.ToolCallLimitExceededException"
+
+
+def default_limit(row, expected_counts):
+    total = sum(expected_counts.values())
+    return (
+        row.get("counts") == expected_counts
+        and row.get("countsAfterManagerProbe") == expected_counts
+        and row.get("modelCalls") == total + 1
+        and row.get("lastPromptToolResults") == total
+        and row.get("modelSawLimitError") is False
+        and row.get("callerException") is None
+        and row.get("responseCount") == row.get("generationCount") == 1
+        and row.get("finishReason") == "toolCallLimitExceeded"
+        and row.get("managerProbeException", {}).get("type") == LIMIT_EXCEPTION
+    )
+
+
+def limit_error_result(row):
+    results = row["lastToolResults"]
+    return (
+        row["counts"] == {"tick": 1}
+        and row["modelCalls"] == 3
+        and row["modelSawLimitError"]
+        and row["finishReason"] == "stop"
+        and [result["id"] for result in results] == ["1-tick", "2-tick"]
+        and results[-1]["responseData"].startswith("Tool call limit (1) exceeded")
+    )
+
+
+def crossed_steps(row):
+    return (
+        row["counts"] == {"tick": 45}
+        and row["modelCalls"] == 46
+        and row["executedToolSteps"] == list(range(1, 46))
+        and row["toolResultsSeenPerModelCall"] == list(range(46))
+        and row["finishReason"] == "stop"
+    )
+
+
+def resumed(row, book_count, book_result):
+    expected = {"book": book_count, "status": 1}
+    results = row["resumedModelToolResults"]
+    return (
+        row["beforeDecision"] == PAUSED
+        and row["afterDecision"] == row["counts"] == expected
+        and row["modelCalls"] == 2
+        and row["finishReason"] == "stop"
+        and [result["id"] for result in results] == ["1-status", "1-book"]
+        and [result["responseData"] for result in results] == ['"status ran"', book_result]
+    )
+
+
+def main():
+    observed = json.loads((RESULTS / "observations.json").read_text(encoding="utf-8"))
+    summary = {}
+
+    def assess(key, predicate, source=None, success="支持"):
+        evidence = observed.get(source or key)
+        if evidence is None or (key == "H1b" and evidence.get("callerException")):
+            verdict = "无法运行"
+        else:
+            verdict = success if predicate(evidence) else "不支持"
+        summary[key] = {"verdict": verdict, "evidence": evidence}
+
+    assess("H1a", lambda row: default_limit(row, {"tick": 40}))
+    assess("H1b", lambda row: default_limit(row, {"tick": 40}))
+    assess("H2", lambda row: default_limit(row, {f"tick{name}": 30 for name in "ABCDE"}))
+    assess("H3a", lambda row: default_limit(row, {"tick": 40}), source="H1a")
+    assess("H3b", limit_error_result)
+    assess("H4", crossed_steps)
+    assess("H5a", lambda row: (
+        row["counts"] == PAUSED and row["modelCalls"] == 1
+        and row["batchKeys"] == ["1-status", "1-book"]
+        and row["awaitingKeys"] == ["1-book"]
+    ))
+    assess("H5b", lambda row: resumed(row, 1, '"book ran"'))
+    assess("H5c", lambda row: resumed(row, 0, "The user did not allow this tool call."), success="记录")
+    assess("H6a", lambda row: (
+        row["counts"] == {"direct": 1, "status": 0} and row["modelCalls"] == 1
+        and row["lastModelToolResults"] == [] and row["finishReason"] == "returnDirect"
+        and row["generationText"] == '"direct ran"'
+    ))
+    assess("H6b", lambda row: (
+        row["counts"] == {"direct": 1, "status": 1} and row["modelCalls"] == 2
+        and [result["name"] for result in row["lastModelToolResults"]] == ["direct", "status"]
+        and row["finishReason"] == "stop"
+    ))
+    assess("H7", lambda row: (
+        row["modelCalls"] == 0 and row["callerException"].get("type") == "java.lang.IllegalStateException"
+        and "At most one ToolAdvisor" in row["callerException"].get("message", "")
+    ))
+
+    (RESULTS / "summary.json").write_text(
+        json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    print("| 假设 | 结论 | 模型调用 | 工具执行 | 停止原因或异常 |")
+    print("| --- | --- | ---: | --- | --- |")
+    for key, item in summary.items():
+        row = item["evidence"] or {}
+        counts = ", ".join(f"{name}={count}" for name, count in row.get("counts", {}).items())
+        finish = row.get("finishReason") or (row.get("callerException") or {}).get("type", "—")
+        print(f"| {key} | {item['verdict']} | {row.get('modelCalls', '—')} | {counts or '—'} | {finish} |")
+
+
+if __name__ == "__main__":
+    main()
