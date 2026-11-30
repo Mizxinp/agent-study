@@ -1,0 +1,674 @@
+{
+  "runs": {
+    "generateText": {
+      "delayed": {
+        "modelCalls": 5,
+        "executions": [
+          {
+            "modelCall": 1,
+            "toolCallId": "stock-1"
+          },
+          {
+            "modelCall": 2,
+            "toolCallId": "stock-2"
+          },
+          {
+            "modelCall": 3,
+            "toolCallId": "stock-3"
+          },
+          {
+            "modelCall": 4,
+            "toolCallId": "stock-4"
+          }
+        ],
+        "finishReason": "stop",
+        "stoppedBy": "model",
+        "steps": [
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [
+              "program-1"
+            ],
+            "providerResults": [],
+            "clientResults": [
+              "stock-1"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [],
+            "providerResults": [],
+            "clientResults": [
+              "stock-2"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [],
+            "providerResults": [],
+            "clientResults": [
+              "stock-3"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [],
+            "providerResults": [],
+            "clientResults": [
+              "stock-4"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "stop",
+            "providerCalls": [],
+            "providerResults": [
+              "program-1"
+            ],
+            "clientResults": [],
+            "approvalRequests": []
+          }
+        ],
+        "requests": [
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": "local-container-01"
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": "local-container-01"
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": "local-container-01"
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": "local-container-01"
+          }
+        ]
+      },
+      "providerOnly": {
+        "modelCalls": 2,
+        "executions": [],
+        "finishReason": "stop",
+        "stoppedBy": "model",
+        "steps": [
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [
+              "program-1"
+            ],
+            "providerResults": [],
+            "clientResults": [],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "stop",
+            "providerCalls": [],
+            "providerResults": [
+              "program-1"
+            ],
+            "clientResults": [],
+            "approvalRequests": []
+          }
+        ],
+        "requests": [
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          }
+        ]
+      },
+      "withoutDeferred": {
+        "modelCalls": 1,
+        "executions": [],
+        "finishReason": "tool-calls",
+        "stoppedBy": "model",
+        "steps": [
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [
+              "program-1"
+            ],
+            "providerResults": [],
+            "clientResults": [],
+            "approvalRequests": []
+          }
+        ],
+        "requests": [
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          }
+        ]
+      },
+      "interrupted": {
+        "modelCalls": 1,
+        "executions": [],
+        "finishReason": "interrupted",
+        "stoppedBy": "model",
+        "steps": [
+          {
+            "finishReason": "interrupted",
+            "providerCalls": [
+              "program-1"
+            ],
+            "providerResults": [],
+            "clientResults": [],
+            "approvalRequests": []
+          }
+        ],
+        "requests": [
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          }
+        ]
+      },
+      "approval": {
+        "modelCalls": 1,
+        "executions": [],
+        "finishReason": "tool-calls",
+        "stoppedBy": "approval",
+        "steps": [
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [
+              "program-1"
+            ],
+            "providerResults": [],
+            "clientResults": [],
+            "approvalRequests": [
+              "stock-1"
+            ]
+          }
+        ],
+        "requests": [
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          }
+        ]
+      },
+      "withoutForwarding": {
+        "modelCalls": 5,
+        "executions": [
+          {
+            "modelCall": 1,
+            "toolCallId": "stock-1"
+          },
+          {
+            "modelCall": 2,
+            "toolCallId": "stock-2"
+          },
+          {
+            "modelCall": 3,
+            "toolCallId": "stock-3"
+          },
+          {
+            "modelCall": 4,
+            "toolCallId": "stock-4"
+          }
+        ],
+        "finishReason": "stop",
+        "stoppedBy": "model",
+        "steps": [
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [
+              "program-1"
+            ],
+            "providerResults": [],
+            "clientResults": [
+              "stock-1"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [],
+            "providerResults": [],
+            "clientResults": [
+              "stock-2"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [],
+            "providerResults": [],
+            "clientResults": [
+              "stock-3"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [],
+            "providerResults": [],
+            "clientResults": [
+              "stock-4"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "stop",
+            "providerCalls": [],
+            "providerResults": [
+              "program-1"
+            ],
+            "clientResults": [],
+            "approvalRequests": []
+          }
+        ],
+        "requests": [
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          }
+        ]
+      }
+    },
+    "streamText": {
+      "delayed": {
+        "modelCalls": 5,
+        "executions": [
+          {
+            "modelCall": 1,
+            "toolCallId": "stock-1"
+          },
+          {
+            "modelCall": 2,
+            "toolCallId": "stock-2"
+          },
+          {
+            "modelCall": 3,
+            "toolCallId": "stock-3"
+          },
+          {
+            "modelCall": 4,
+            "toolCallId": "stock-4"
+          }
+        ],
+        "finishReason": "stop",
+        "stoppedBy": "model",
+        "steps": [
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [
+              "program-1"
+            ],
+            "providerResults": [],
+            "clientResults": [
+              "stock-1"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [],
+            "providerResults": [],
+            "clientResults": [
+              "stock-2"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [],
+            "providerResults": [],
+            "clientResults": [
+              "stock-3"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [],
+            "providerResults": [],
+            "clientResults": [
+              "stock-4"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "stop",
+            "providerCalls": [],
+            "providerResults": [
+              "program-1"
+            ],
+            "clientResults": [],
+            "approvalRequests": []
+          }
+        ],
+        "requests": [
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": "local-container-01"
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": "local-container-01"
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": "local-container-01"
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": "local-container-01"
+          }
+        ]
+      },
+      "providerOnly": {
+        "modelCalls": 2,
+        "executions": [],
+        "finishReason": "stop",
+        "stoppedBy": "model",
+        "steps": [
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [
+              "program-1"
+            ],
+            "providerResults": [],
+            "clientResults": [],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "stop",
+            "providerCalls": [],
+            "providerResults": [
+              "program-1"
+            ],
+            "clientResults": [],
+            "approvalRequests": []
+          }
+        ],
+        "requests": [
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          }
+        ]
+      },
+      "withoutDeferred": {
+        "modelCalls": 1,
+        "executions": [],
+        "finishReason": "tool-calls",
+        "stoppedBy": "model",
+        "steps": [
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [
+              "program-1"
+            ],
+            "providerResults": [],
+            "clientResults": [],
+            "approvalRequests": []
+          }
+        ],
+        "requests": [
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          }
+        ]
+      },
+      "interrupted": {
+        "modelCalls": 1,
+        "executions": [],
+        "finishReason": "interrupted",
+        "stoppedBy": "model",
+        "steps": [
+          {
+            "finishReason": "interrupted",
+            "providerCalls": [
+              "program-1"
+            ],
+            "providerResults": [],
+            "clientResults": [],
+            "approvalRequests": []
+          }
+        ],
+        "requests": [
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          }
+        ]
+      },
+      "approval": {
+        "modelCalls": 1,
+        "executions": [],
+        "finishReason": "tool-calls",
+        "stoppedBy": "approval",
+        "steps": [
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [
+              "program-1"
+            ],
+            "providerResults": [],
+            "clientResults": [],
+            "approvalRequests": [
+              "stock-1"
+            ]
+          }
+        ],
+        "requests": [
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          }
+        ]
+      },
+      "withoutForwarding": {
+        "modelCalls": 5,
+        "executions": [
+          {
+            "modelCall": 1,
+            "toolCallId": "stock-1"
+          },
+          {
+            "modelCall": 2,
+            "toolCallId": "stock-2"
+          },
+          {
+            "modelCall": 3,
+            "toolCallId": "stock-3"
+          },
+          {
+            "modelCall": 4,
+            "toolCallId": "stock-4"
+          }
+        ],
+        "finishReason": "stop",
+        "stoppedBy": "model",
+        "steps": [
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [
+              "program-1"
+            ],
+            "providerResults": [],
+            "clientResults": [
+              "stock-1"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [],
+            "providerResults": [],
+            "clientResults": [
+              "stock-2"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [],
+            "providerResults": [],
+            "clientResults": [
+              "stock-3"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "tool-calls",
+            "providerCalls": [],
+            "providerResults": [],
+            "clientResults": [
+              "stock-4"
+            ],
+            "approvalRequests": []
+          },
+          {
+            "finishReason": "stop",
+            "providerCalls": [],
+            "providerResults": [
+              "program-1"
+            ],
+            "clientResults": [],
+            "approvalRequests": []
+          }
+        ],
+        "requests": [
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          },
+          {
+            "allowedCallers": [
+              "code_execution_20260120"
+            ],
+            "containerId": null
+          }
+        ]
+      }
+    }
+  },
+  "mapping": {
+    "allowed_callers": [
+      "code_execution_20260120"
+    ],
+    "betas": [
+      "advanced-tool-use-2025-11-20"
+    ]
+  },
+  "history": {
+    "rows": 10000,
+    "matched": 250,
+    "sampleRows": 5,
+    "full": 537821,
+    "filtered": 611,
+    "method": "JSON.stringify(messages).length (UTF-16 code units)"
+  }
+}
