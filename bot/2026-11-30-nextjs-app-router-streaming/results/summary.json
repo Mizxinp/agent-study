@@ -1,0 +1,304 @@
+{
+  "transport": "next dev, Node.js, loopback HTTP",
+  "H1": {
+    "conclusion": "支持",
+    "checks": {
+      "separateReads": true,
+      "firstReadBeforeLastEnqueue": true,
+      "lastEnqueueBeforeLastRead": true
+    },
+    "timing": {
+      "zero": "server first-enqueue",
+      "server": [
+        {
+          "name": "promise-start",
+          "ms": -0.514
+        },
+        {
+          "name": "first-enqueue",
+          "ms": 0
+        },
+        {
+          "name": "handler-return",
+          "ms": 0.054
+        },
+        {
+          "name": "last-enqueue",
+          "ms": 250.895
+        },
+        {
+          "name": "body-close",
+          "ms": 250.996
+        },
+        {
+          "name": "after-callback",
+          "ms": 252.039
+        },
+        {
+          "name": "promise-end",
+          "ms": 500.331
+        }
+      ],
+      "client": [
+        {
+          "name": "chunk",
+          "ms": 1.466,
+          "data": "first\n"
+        },
+        {
+          "name": "chunk",
+          "ms": 252.04,
+          "data": "last\n"
+        },
+        {
+          "name": "body-eof",
+          "ms": 252.15
+        },
+        {
+          "name": "shutdown-request",
+          "ms": 252.249
+        },
+        {
+          "name": "server-exit",
+          "ms": 553.977,
+          "data": "code=0, signal=null"
+        }
+      ]
+    }
+  },
+  "H2": {
+    "conclusion": "支持",
+    "checks": {
+      "directHeadersMatch": true,
+      "httpHeadersMatch": true
+    },
+    "direct": {
+      "cache-control": "no-cache",
+      "connection": "keep-alive",
+      "content-type": "text/event-stream",
+      "x-accel-buffering": "no",
+      "x-vercel-ai-ui-message-stream": "v1"
+    },
+    "http": {
+      "cache-control": "no-cache",
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "text/event-stream",
+      "date": "Mon, 30 Nov 2026 13:18:21 GMT",
+      "transfer-encoding": "chunked",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "x-accel-buffering": "no",
+      "x-vercel-ai-ui-message-stream": "v1"
+    }
+  },
+  "H3": {
+    "conclusion": "支持",
+    "checks": {
+      "consumerStartedBeforeReturn": true,
+      "responseReturnedBeforeConsumerEnd": true,
+      "bodyReadableBeforeConsumerEnd": true
+    },
+    "timing": {
+      "zero": "consume-start",
+      "events": [
+        {
+          "name": "consume-start",
+          "ms": 0
+        },
+        {
+          "name": "response-return",
+          "ms": 0.292
+        },
+        {
+          "name": "first-readable",
+          "ms": 0.484
+        },
+        {
+          "name": "consume-end",
+          "ms": 200.912
+        }
+      ]
+    }
+  },
+  "H4": {
+    "conclusion": "支持",
+    "checks": {
+      "requestAAborted": true,
+      "requestBAborted": true,
+      "modelAObservedAbort": true,
+      "modelBObservedAbort": true,
+      "sdkAObservedAbort": true,
+      "sdkBObservedAbort": true,
+      "withoutDrainCancelled": true,
+      "withDrainAborted": true
+    },
+    "withoutDrain": {
+      "outcome": {
+        "isAborted": false,
+        "isCancelled": true,
+        "outcome": {
+          "status": "unknown"
+        }
+      },
+      "propagated": true,
+      "modelAborted": true,
+      "sdkAborted": true,
+      "timing": {
+        "zero": "client-abort",
+        "client": [
+          {
+            "name": "text-delta",
+            "ms": -0.004
+          },
+          {
+            "name": "client-abort",
+            "ms": 0
+          }
+        ],
+        "server": [
+          {
+            "name": "request-signal-abort",
+            "ms": 3.783
+          },
+          {
+            "name": "model-signal-abort",
+            "ms": 4.252
+          },
+          {
+            "name": "stream-text-on-abort",
+            "ms": 4.553
+          },
+          {
+            "name": "on-end",
+            "ms": 5.238,
+            "data": {
+              "isAborted": false,
+              "isCancelled": true,
+              "outcome": {
+                "status": "unknown"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "withDrain": {
+      "outcome": {
+        "isAborted": true,
+        "outcome": {
+          "status": "aborted"
+        }
+      },
+      "propagated": true,
+      "modelAborted": true,
+      "sdkAborted": true,
+      "timing": {
+        "zero": "client-abort",
+        "client": [
+          {
+            "name": "text-delta",
+            "ms": -0.004
+          },
+          {
+            "name": "client-abort",
+            "ms": 0
+          }
+        ],
+        "server": [
+          {
+            "name": "request-signal-abort",
+            "ms": 0.694
+          },
+          {
+            "name": "model-signal-abort",
+            "ms": 0.84
+          },
+          {
+            "name": "stream-text-on-abort",
+            "ms": 0.966
+          },
+          {
+            "name": "on-end",
+            "ms": 1.679,
+            "data": {
+              "isAborted": true,
+              "outcome": {
+                "status": "aborted"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "H5": {
+    "conclusion": "支持",
+    "checks": {
+      "callbackAfterHandlerReturn": true,
+      "callbackAfterFirstRead": true,
+      "callbackAfterServerBodyClose": true,
+      "promiseStartedBeforeFirstRead": true,
+      "promiseSettledAfterClientEof": true,
+      "shutdownRequestedBeforePromiseEnd": true,
+      "gracefulExitAfterPromiseEnd": true
+    },
+    "timing": {
+      "zero": "server first-enqueue",
+      "server": [
+        {
+          "name": "promise-start",
+          "ms": -0.514
+        },
+        {
+          "name": "first-enqueue",
+          "ms": 0
+        },
+        {
+          "name": "handler-return",
+          "ms": 0.054
+        },
+        {
+          "name": "last-enqueue",
+          "ms": 250.895
+        },
+        {
+          "name": "body-close",
+          "ms": 250.996
+        },
+        {
+          "name": "after-callback",
+          "ms": 252.039
+        },
+        {
+          "name": "promise-end",
+          "ms": 500.331
+        }
+      ],
+      "client": [
+        {
+          "name": "chunk",
+          "ms": 1.466,
+          "data": "first\n"
+        },
+        {
+          "name": "chunk",
+          "ms": 252.04,
+          "data": "last\n"
+        },
+        {
+          "name": "body-eof",
+          "ms": 252.15
+        },
+        {
+          "name": "shutdown-request",
+          "ms": 252.249
+        },
+        {
+          "name": "server-exit",
+          "ms": 553.977,
+          "data": "code=0, signal=null"
+        }
+      ]
+    }
+  }
+}

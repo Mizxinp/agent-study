@@ -1,0 +1,181 @@
+{
+  "transport": "next dev, Node.js, loopback HTTP",
+  "stream": {
+    "value": {
+      "client": [
+        {
+          "name": "chunk",
+          "ms": 22392959.018,
+          "data": "first\n"
+        },
+        {
+          "name": "chunk",
+          "ms": 22393209.592,
+          "data": "last\n"
+        },
+        {
+          "name": "body-eof",
+          "ms": 22393209.702
+        },
+        {
+          "name": "shutdown-request",
+          "ms": 22393209.801
+        },
+        {
+          "name": "server-exit",
+          "ms": 22393511.529,
+          "data": "code=0, signal=null"
+        }
+      ],
+      "server": [
+        {
+          "name": "promise-start",
+          "ms": 22392957.038
+        },
+        {
+          "name": "first-enqueue",
+          "ms": 22392957.552
+        },
+        {
+          "name": "handler-return",
+          "ms": 22392957.606
+        },
+        {
+          "name": "last-enqueue",
+          "ms": 22393208.447
+        },
+        {
+          "name": "body-close",
+          "ms": 22393208.548
+        },
+        {
+          "name": "after-callback",
+          "ms": 22393209.591
+        },
+        {
+          "name": "promise-end",
+          "ms": 22393457.883
+        }
+      ]
+    }
+  },
+  "headersDirect": {
+    "value": {
+      "cache-control": "no-cache",
+      "connection": "keep-alive",
+      "content-type": "text/event-stream",
+      "x-accel-buffering": "no",
+      "x-vercel-ai-ui-message-stream": "v1"
+    }
+  },
+  "headersHttp": {
+    "value": {
+      "cache-control": "no-cache",
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "text/event-stream",
+      "date": "Mon, 30 Nov 2026 13:18:21 GMT",
+      "transfer-encoding": "chunked",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "x-accel-buffering": "no",
+      "x-vercel-ai-ui-message-stream": "v1"
+    }
+  },
+  "tee": {
+    "value": [
+      {
+        "name": "consume-start",
+        "ms": 22391442.387
+      },
+      {
+        "name": "response-return",
+        "ms": 22391442.679
+      },
+      {
+        "name": "first-readable",
+        "ms": 22391442.871
+      },
+      {
+        "name": "consume-end",
+        "ms": 22391643.299
+      }
+    ]
+  },
+  "disconnectA": {
+    "value": {
+      "client": [
+        {
+          "name": "text-delta",
+          "ms": 22392899.99
+        },
+        {
+          "name": "client-abort",
+          "ms": 22392899.994
+        }
+      ],
+      "server": [
+        {
+          "name": "request-signal-abort",
+          "ms": 22392903.777
+        },
+        {
+          "name": "model-signal-abort",
+          "ms": 22392904.246
+        },
+        {
+          "name": "stream-text-on-abort",
+          "ms": 22392904.547
+        },
+        {
+          "name": "on-end",
+          "ms": 22392905.232,
+          "data": {
+            "isAborted": false,
+            "isCancelled": true,
+            "outcome": {
+              "status": "unknown"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "disconnectB": {
+    "value": {
+      "client": [
+        {
+          "name": "text-delta",
+          "ms": 22392931.409
+        },
+        {
+          "name": "client-abort",
+          "ms": 22392931.413
+        }
+      ],
+      "server": [
+        {
+          "name": "request-signal-abort",
+          "ms": 22392932.107
+        },
+        {
+          "name": "model-signal-abort",
+          "ms": 22392932.253
+        },
+        {
+          "name": "stream-text-on-abort",
+          "ms": 22392932.379
+        },
+        {
+          "name": "on-end",
+          "ms": 22392933.092,
+          "data": {
+            "isAborted": true,
+            "outcome": {
+              "status": "aborted"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
