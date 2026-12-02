@@ -24,7 +24,18 @@ function pathFor(runId: string) {
 
 export function readLog(runId: string): RequestEvent[] {
   try {
-    return readFileSync(pathFor(runId), 'utf8').trim().split('\n').map(line => JSON.parse(line));
+    const lines = readFileSync(pathFor(runId), 'utf8').split('\n');
+    const events: RequestEvent[] = [];
+    for (const [index, line] of lines.entries()) {
+      if (!line.trim()) continue;
+      try {
+        events.push(JSON.parse(line));
+      } catch (error) {
+        // An append may still be in progress on the unterminated last line.
+        if (index !== lines.length - 1 || !(error instanceof SyntaxError)) throw error;
+      }
+    }
+    return events;
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === 'ENOENT') return [];
     throw error;

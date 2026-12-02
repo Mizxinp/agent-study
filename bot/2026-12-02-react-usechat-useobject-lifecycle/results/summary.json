@@ -3,7 +3,7 @@
     "conclusion": "支持",
     "reason": "在流式中卸载并返回，核对中止、块数和返回状态",
     "method": "Playwright + next start",
-    "elapsedMs": 1263,
+    "elapsedMs": 658,
     "post": 1,
     "get": 0,
     "getAttempts": 0,
@@ -14,7 +14,7 @@
     ],
     "chunks": [
       [
-        4,
+        3,
         20
       ]
     ],
@@ -38,7 +38,7 @@
     "conclusion": "支持",
     "reason": "在流式中卸载并返回，核对中止、块数和返回状态",
     "method": "Playwright + next start",
-    "elapsedMs": 2441,
+    "elapsedMs": 2125,
     "post": 1,
     "get": 0,
     "getAttempts": 0,
@@ -73,7 +73,7 @@
     "conclusion": "记录",
     "reason": "记录无节流的提交次数及 ready 时的文本长度",
     "method": "Playwright + next start",
-    "elapsedMs": 1368,
+    "elapsedMs": 1184,
     "post": 1,
     "get": 0,
     "getAttempts": 0,
@@ -97,7 +97,7 @@
     ],
     "finalLength": 200,
     "readyLength": 200,
-    "commits": 53,
+    "commits": 55,
     "textChanges": 50,
     "finishes": [],
     "close": 0,
@@ -107,7 +107,7 @@
     "conclusion": "支持",
     "reason": "比较提交次数，检查第一次回到 ready 时的完整文本",
     "method": "Playwright + next start",
-    "elapsedMs": 1345,
+    "elapsedMs": 1198,
     "post": 1,
     "get": 0,
     "getAttempts": 0,
@@ -139,9 +139,9 @@
   },
   "H2 shared": {
     "conclusion": "记录",
-    "reason": "同一时刻快照长度不同的样本 30/34",
+    "reason": "同一时刻快照长度不同的样本 31/34",
     "method": "Playwright + next start",
-    "elapsedMs": 1404,
+    "elapsedMs": 1314,
     "post": 1,
     "get": 0,
     "getAttempts": 0,
@@ -165,7 +165,7 @@
     ],
     "finalLength": 200,
     "readyLength": 200,
-    "commits": 53,
+    "commits": 55,
     "textChanges": 50,
     "finishes": [],
     "close": 0,
@@ -175,7 +175,7 @@
     "conclusion": "支持",
     "reason": "挂载时 GET 及空续接期间的状态序列",
     "method": "Playwright + next start",
-    "elapsedMs": 503,
+    "elapsedMs": 382,
     "post": 0,
     "get": 1,
     "getAttempts": 1,
@@ -202,7 +202,7 @@
     "conclusion": "记录",
     "reason": "分别记录浏览器 fetch 尝试、服务端收到的 GET 和中止信号",
     "method": "Playwright + next dev",
-    "elapsedMs": 931,
+    "elapsedMs": 882,
     "post": 0,
     "get": 1,
     "getAttempts": 2,
@@ -230,7 +230,7 @@
     "conclusion": "不支持",
     "reason": "断开后由 visibilitychange 触发一次续接，检查完整文本和助手消息数",
     "method": "Playwright + next start",
-    "elapsedMs": 1817,
+    "elapsedMs": 1672,
     "post": 1,
     "get": 1,
     "getAttempts": 1,
@@ -259,7 +259,7 @@
     "beforeLength": 12,
     "finalLength": 48,
     "readyLength": 48,
-    "commits": 15,
+    "commits": 16,
     "textChanges": 12,
     "finishes": [],
     "close": 0,
@@ -269,7 +269,7 @@
     "conclusion": "支持",
     "reason": "HTTP 500 或正常完成后无额外 GET",
     "method": "Playwright + next start",
-    "elapsedMs": 869,
+    "elapsedMs": 671,
     "post": 1,
     "get": 1,
     "getAttempts": 1,
@@ -302,7 +302,7 @@
     "conclusion": "支持",
     "reason": "HTTP 500 或正常完成后无额外 GET",
     "method": "Playwright + next start",
-    "elapsedMs": 1945,
+    "elapsedMs": 1672,
     "post": 1,
     "get": 1,
     "getAttempts": 1,
@@ -330,7 +330,7 @@
     ],
     "finalLength": 48,
     "readyLength": 48,
-    "commits": 16,
+    "commits": 15,
     "textChanges": 12,
     "finishes": [],
     "close": 0,
@@ -340,7 +340,7 @@
     "conclusion": "记录",
     "reason": "续接 GET 1 次，断开时长度 24，最终长度 24，前缀保留 false",
     "method": "Playwright + next start",
-    "elapsedMs": 1866,
+    "elapsedMs": 1670,
     "post": 1,
     "get": 2,
     "getAttempts": 2,
@@ -383,7 +383,7 @@
     "conclusion": "记录",
     "reason": "续接 GET 1 次，断开时长度 24，最终长度 48，前缀保留 true",
     "method": "Playwright + next start",
-    "elapsedMs": 1788,
+    "elapsedMs": 1675,
     "post": 1,
     "get": 2,
     "getAttempts": 2,
@@ -416,7 +416,7 @@
     "beforeLength": 12,
     "finalLength": 48,
     "readyLength": 48,
-    "commits": 17,
+    "commits": 18,
     "textChanges": 12,
     "finishes": [],
     "close": 0,
@@ -426,7 +426,7 @@
     "conclusion": "支持",
     "reason": "部分对象照常渲染，最终 schema 错误只经 onFinish 交付",
     "method": "Playwright + next start",
-    "elapsedMs": 903,
+    "elapsedMs": 859,
     "post": 1,
     "get": 0,
     "getAttempts": 0,
@@ -444,7 +444,7 @@
     "textChanges": 0,
     "finishes": [
       {
-        "at": 767.7000000029802,
+        "at": 726.8000000044703,
         "error": "AI_TypeValidationError"
       }
     ],
@@ -459,7 +459,7 @@
     "conclusion": "支持",
     "reason": "核对首请求 abort、服务端峰值、两次 onFinish 和最终对象",
     "method": "Playwright + next start",
-    "elapsedMs": 1143,
+    "elapsedMs": 1133,
     "post": 2,
     "get": 0,
     "getAttempts": 0,
@@ -479,14 +479,14 @@
     "textChanges": 0,
     "finishes": [
       {
-        "at": 639.5,
+        "at": 634.3999999985099,
         "object": {
           "label": "first",
           "value": 7
         }
       },
       {
-        "at": 1008,
+        "at": 1000,
         "object": {
           "label": "second",
           "value": 7
@@ -504,7 +504,7 @@
     "conclusion": "支持",
     "reason": "核对首请求 abort、服务端峰值、两次 onFinish 和最终对象",
     "method": "Playwright + next start",
-    "elapsedMs": 1174,
+    "elapsedMs": 1133,
     "post": 2,
     "get": 0,
     "getAttempts": 0,
@@ -524,7 +524,7 @@
     "textChanges": 0,
     "finishes": [
       {
-        "at": 1040.8999999985099,
+        "at": 997,
         "object": {
           "label": "second",
           "value": 7
@@ -542,7 +542,7 @@
     "conclusion": "支持",
     "reason": "相同 id 共享流中 object，B 的 isLoading 始终为 false",
     "method": "Playwright + next start",
-    "elapsedMs": 771,
+    "elapsedMs": 772,
     "post": 1,
     "get": 0,
     "getAttempts": 0,
@@ -560,7 +560,7 @@
     "textChanges": 0,
     "finishes": [
       {
-        "at": 639.1000000014901,
+        "at": 642.4000000059605,
         "object": {
           "label": "first",
           "value": 7
@@ -578,7 +578,7 @@
     "conclusion": "支持",
     "reason": "stop 中止请求并保留已渲染的部分对象",
     "method": "Playwright + next start",
-    "elapsedMs": 494,
+    "elapsedMs": 482,
     "post": 1,
     "get": 0,
     "getAttempts": 0,
@@ -605,7 +605,7 @@
     "conclusion": "支持",
     "reason": "浏览器 fetch 与服务端原文一致，检查外层字段和客户端校验",
     "method": "Playwright + next start",
-    "elapsedMs": 961,
+    "elapsedMs": 944,
     "post": 2,
     "get": 0,
     "getAttempts": 0,
@@ -625,7 +625,7 @@
     "textChanges": 0,
     "finishes": [
       {
-        "at": 490.79999999701977,
+        "at": 475.1000000014901,
         "error": "AI_TypeValidationError"
       }
     ],
@@ -639,7 +639,7 @@
     "conclusion": "支持",
     "reason": "浏览器 fetch 与服务端原文一致，检查外层字段和客户端校验",
     "method": "Playwright + next start",
-    "elapsedMs": 951,
+    "elapsedMs": 944,
     "post": 2,
     "get": 0,
     "getAttempts": 0,
@@ -659,7 +659,7 @@
     "textChanges": 0,
     "finishes": [
       {
-        "at": 481.40000000596046,
+        "at": 473.19999999552965,
         "object": {
           "result": "red"
         }
@@ -675,7 +675,7 @@
     "conclusion": "支持",
     "reason": "浏览器 fetch 与服务端原文一致，检查外层字段和客户端校验",
     "method": "Playwright + next start",
-    "elapsedMs": 2599,
+    "elapsedMs": 2552,
     "post": 2,
     "get": 0,
     "getAttempts": 0,
@@ -695,7 +695,7 @@
     "textChanges": 0,
     "finishes": [
       {
-        "at": 1327.8999999985099,
+        "at": 1277.2000000029802,
         "object": {
           "elements": [
             {
@@ -729,7 +729,7 @@
     "conclusion": "支持",
     "reason": "组件卸载后的 close 次数",
     "method": "Playwright + next start",
-    "elapsedMs": 197,
+    "elapsedMs": 185,
     "post": 0,
     "get": 0,
     "getAttempts": 0,
@@ -752,7 +752,7 @@
     "conclusion": "支持",
     "reason": "外部 Chat dispose 完成后的 close 次数",
     "method": "Playwright + next start",
-    "elapsedMs": 215,
+    "elapsedMs": 135,
     "post": 0,
     "get": 0,
     "getAttempts": 0,
@@ -775,7 +775,7 @@
     "conclusion": "支持",
     "reason": "断开后由 visibilitychange 触发一次续接，检查完整文本和助手消息数",
     "method": "Playwright + next start",
-    "elapsedMs": 2217,
+    "elapsedMs": 2193,
     "post": 1,
     "get": 2,
     "getAttempts": 2,
@@ -808,7 +808,7 @@
     "beforeLength": 12,
     "finalLength": 48,
     "readyLength": 48,
-    "commits": 25,
+    "commits": 24,
     "textChanges": 19,
     "finishes": [],
     "close": 0,
@@ -818,7 +818,7 @@
     "conclusion": "支持",
     "reason": "直接调用 POST 验证 SDK 输出的两种外层字段",
     "method": "Node direct POST",
-    "elapsedMs": 92,
+    "elapsedMs": 38,
     "post": 2,
     "get": 0,
     "getAttempts": 0,
