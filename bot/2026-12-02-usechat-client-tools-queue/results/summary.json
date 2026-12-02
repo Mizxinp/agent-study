@@ -1,0 +1,110 @@
+{
+  "H1": {
+    "conclusion": "支持",
+    "reason": "验证 HTTP 续发、请求体与同一助手消息合并",
+    "transport": "Next HTTP",
+    "requests": 2,
+    "elapsedMs": 64
+  },
+  "H1 control": {
+    "conclusion": "支持",
+    "reason": "验证工具回填后没有自动请求",
+    "transport": "Next HTTP",
+    "requests": 1,
+    "elapsedMs": 13
+  },
+  "H2": {
+    "conclusion": "支持",
+    "reason": "验证回填的等待结果与 stop 前的状态，并记录 stop 耗时",
+    "transport": "direct POST",
+    "requests": 1,
+    "elapsedMs": 4022
+  },
+  "H3": {
+    "conclusion": "支持",
+    "reason": "验证等齐 A 与 B 后续发，续发体包含 output-error",
+    "transport": "direct POST",
+    "requests": 2,
+    "elapsedMs": 316
+  },
+  "H3 preliminary": {
+    "conclusion": "支持",
+    "reason": "对照 preliminary 与正式输出的 helper 返回值",
+    "transport": "Node",
+    "elapsedMs": 0
+  },
+  "H4a": {
+    "conclusion": "支持",
+    "reason": "验证回复结束后才发出排队消息",
+    "transport": "direct POST",
+    "requests": 2,
+    "elapsedMs": 1018
+  },
+  "H4b": {
+    "conclusion": "支持",
+    "reason": "验证 stop 暂停出队，随后按顺序恢复",
+    "transport": "direct POST",
+    "requests": 3,
+    "elapsedMs": 1579
+  },
+  "H4c": {
+    "conclusion": "支持",
+    "reason": "验证 regenerate 清空排队消息",
+    "transport": "direct POST",
+    "requests": 2,
+    "elapsedMs": 519
+  },
+  "H4d": {
+    "conclusion": "记录",
+    "reason": "记录请求与结束时刻、abort、消息顺序及最终状态",
+    "transport": "direct POST",
+    "requests": 2,
+    "elapsedMs": 512
+  },
+  "H5": {
+    "conclusion": "支持",
+    "reason": "比较 300 ms 异步判定期间 stop 与对照的续发次数",
+    "transport": "direct POST",
+    "requests": 1,
+    "elapsedMs": 307
+  },
+  "H5 control": {
+    "conclusion": "支持",
+    "reason": "比较 300 ms 异步判定期间 stop 与对照的续发次数",
+    "transport": "direct POST",
+    "requests": 2,
+    "elapsedMs": 611
+  },
+  "H6a": {
+    "conclusion": "支持",
+    "reason": "验证步数与 output getter 错误名",
+    "transport": "Node",
+    "elapsedMs": 6
+  },
+  "H6b": {
+    "conclusion": "支持",
+    "reason": "验证步数与 schema",
+    "transport": "Node",
+    "elapsedMs": 2
+  },
+  "H6c": {
+    "conclusion": "支持",
+    "reason": "验证部分对象逐渐补全、最终 schema 与步数",
+    "transport": "Node",
+    "elapsedMs": 44
+  },
+  "H7a": {
+    "conclusion": "支持",
+    "reason": "验证审批续发与服务端 execute 次数",
+    "transport": "direct POST",
+    "requests": 2,
+    "elapsedMs": 11
+  },
+  "H7b": {
+    "conclusion": "支持",
+    "reason": "验证审批续发与服务端 execute 次数",
+    "transport": "direct POST",
+    "requests": 2,
+    "elapsedMs": 8
+  }
+}

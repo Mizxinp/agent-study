@@ -1,0 +1,3173 @@
+{
+  "H1": {
+    "transport": "Next HTTP",
+    "elapsedMs": 64,
+    "requests": [
+      {
+        "at": 1796174276837,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "vwNiySWExnvSsCC5",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "at": 1796174276879,
+        "trigger": "submit-message",
+        "messageId": "assistant-1",
+        "messages": [
+          {
+            "id": "vwNiySWExnvSsCC5",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-getLocation",
+                "state": "output-available",
+                "toolCallId": "call-getLocation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "statuses": [
+      {
+        "at": 1796174276835,
+        "status": "ready"
+      },
+      {
+        "at": 1796174276837,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174276871,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174276878,
+        "status": "ready"
+      },
+      {
+        "at": 1796174276878,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174276896,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174276898,
+        "status": "ready"
+      }
+    ],
+    "finishes": [
+      {
+        "at": 1796174276878,
+        "messageId": "assistant-1",
+        "isAbort": false
+      },
+      {
+        "at": 1796174276898,
+        "messageId": "assistant-1",
+        "isAbort": false
+      }
+    ],
+    "aborts": [],
+    "snapshots": {
+      "final": {
+        "at": 1796174276898,
+        "status": "ready",
+        "requests": 2,
+        "messages": [
+          {
+            "id": "vwNiySWExnvSsCC5",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-getLocation",
+                "state": "output-available",
+                "toolCallId": "call-getLocation"
+              },
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "已收到工具响应。"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      }
+    },
+    "timings": {
+      "send": {
+        "elapsedMs": 62,
+        "timedOut": false
+      },
+      "finish": {
+        "elapsedMs": 0,
+        "timedOut": false
+      }
+    },
+    "facts": {},
+    "server": [
+      {
+        "event": "request",
+        "at": 1796174276857,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "vwNiySWExnvSsCC5",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174276862,
+        "request": 1
+      },
+      {
+        "event": "request",
+        "at": 1796174276885,
+        "trigger": "submit-message",
+        "messageId": "assistant-1",
+        "messages": [
+          {
+            "id": "vwNiySWExnvSsCC5",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-getLocation",
+                "state": "output-available",
+                "toolCallId": "call-getLocation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174276891,
+        "request": 2
+      }
+    ]
+  },
+  "H1 control": {
+    "transport": "Next HTTP",
+    "elapsedMs": 13,
+    "requests": [
+      {
+        "at": 1796174276901,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "5zGXTCpcBO9ZGnub",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "statuses": [
+      {
+        "at": 1796174276900,
+        "status": "ready"
+      },
+      {
+        "at": 1796174276900,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174276912,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174276913,
+        "status": "ready"
+      }
+    ],
+    "finishes": [
+      {
+        "at": 1796174276913,
+        "messageId": "assistant-1",
+        "isAbort": false
+      }
+    ],
+    "aborts": [],
+    "snapshots": {
+      "final": {
+        "at": 1796174276913,
+        "status": "ready",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "5zGXTCpcBO9ZGnub",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-getLocation",
+                "state": "output-available",
+                "toolCallId": "call-getLocation"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      }
+    },
+    "timings": {
+      "send": {
+        "elapsedMs": 13,
+        "timedOut": false
+      },
+      "finish": {
+        "elapsedMs": 0,
+        "timedOut": false
+      }
+    },
+    "facts": {},
+    "server": [
+      {
+        "event": "request",
+        "at": 1796174276907,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "5zGXTCpcBO9ZGnub",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174276911,
+        "request": 1
+      }
+    ]
+  },
+  "H2": {
+    "transport": "direct POST",
+    "elapsedMs": 4022,
+    "requests": [
+      {
+        "at": 1796174276914,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "ULH2ZIagPY6pkkTw",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "statuses": [
+      {
+        "at": 1796174276914,
+        "status": "ready"
+      },
+      {
+        "at": 1796174276914,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174276931,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174278935,
+        "status": "ready"
+      }
+    ],
+    "finishes": [
+      {
+        "at": 1796174278936,
+        "messageId": "assistant-1",
+        "isAbort": true
+      }
+    ],
+    "aborts": [
+      {
+        "at": 1796174278935,
+        "request": 1
+      }
+    ],
+    "snapshots": {
+      "beforeStop": {
+        "at": 1796174278935,
+        "status": "streaming",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "ULH2ZIagPY6pkkTw",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-getLocation",
+                "state": "input-available",
+                "toolCallId": "call-getLocation"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      },
+      "final": {
+        "at": 1796174280936,
+        "status": "ready",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "ULH2ZIagPY6pkkTw",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-getLocation",
+                "state": "input-available",
+                "toolCallId": "call-getLocation"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      }
+    },
+    "timings": {
+      "output": {
+        "elapsedMs": 2000,
+        "timedOut": true
+      },
+      "stop": {
+        "elapsedMs": 2000,
+        "timedOut": true
+      }
+    },
+    "facts": {
+      "entered": true
+    },
+    "server": [
+      {
+        "event": "request",
+        "at": 1796174276915,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "ULH2ZIagPY6pkkTw",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174276933,
+        "request": 1
+      }
+    ]
+  },
+  "H3": {
+    "transport": "direct POST",
+    "elapsedMs": 316,
+    "requests": [
+      {
+        "at": 1796174280937,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "bpHffdzta0UUIjdH",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "并行"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "at": 1796174281245,
+        "trigger": "submit-message",
+        "messageId": "assistant-1",
+        "messages": [
+          {
+            "id": "bpHffdzta0UUIjdH",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "并行"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-A",
+                "state": "output-available",
+                "toolCallId": "call-A"
+              },
+              {
+                "type": "tool-B",
+                "state": "output-error",
+                "toolCallId": "call-B"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "statuses": [
+      {
+        "at": 1796174280937,
+        "status": "ready"
+      },
+      {
+        "at": 1796174280937,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174280944,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174280946,
+        "status": "ready"
+      },
+      {
+        "at": 1796174281245,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174281250,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174281252,
+        "status": "ready"
+      }
+    ],
+    "finishes": [
+      {
+        "at": 1796174280946,
+        "messageId": "assistant-1",
+        "isAbort": false
+      },
+      {
+        "at": 1796174281252,
+        "messageId": "assistant-1",
+        "isAbort": false
+      }
+    ],
+    "aborts": [],
+    "snapshots": {
+      "afterA": {
+        "at": 1796174280944,
+        "status": "streaming",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "bpHffdzta0UUIjdH",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "并行"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-A",
+                "state": "output-available",
+                "toolCallId": "call-A"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      },
+      "beforeB": {
+        "at": 1796174281244,
+        "status": "ready",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "bpHffdzta0UUIjdH",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "并行"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-A",
+                "state": "output-available",
+                "toolCallId": "call-A"
+              },
+              {
+                "type": "tool-B",
+                "state": "input-available",
+                "toolCallId": "call-B"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      },
+      "afterB": {
+        "at": 1796174281245,
+        "status": "submitted",
+        "requests": 2,
+        "messages": [
+          {
+            "id": "bpHffdzta0UUIjdH",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "并行"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-A",
+                "state": "output-available",
+                "toolCallId": "call-A"
+              },
+              {
+                "type": "tool-B",
+                "state": "output-error",
+                "toolCallId": "call-B"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      },
+      "final": {
+        "at": 1796174281252,
+        "status": "ready",
+        "requests": 2,
+        "messages": [
+          {
+            "id": "bpHffdzta0UUIjdH",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "并行"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-A",
+                "state": "output-available",
+                "toolCallId": "call-A"
+              },
+              {
+                "type": "tool-B",
+                "state": "output-error",
+                "toolCallId": "call-B"
+              },
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "已收到工具响应。"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      }
+    },
+    "timings": {
+      "send": {
+        "elapsedMs": 9,
+        "timedOut": false
+      },
+      "finish": {
+        "elapsedMs": 0,
+        "timedOut": false
+      }
+    },
+    "facts": {
+      "bScheduledAt": 1796174280944,
+      "bSubmitted": true
+    },
+    "server": [
+      {
+        "event": "request",
+        "at": 1796174280938,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "bpHffdzta0UUIjdH",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "并行"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174280946,
+        "request": 1
+      },
+      {
+        "event": "request",
+        "at": 1796174281245,
+        "trigger": "submit-message",
+        "messageId": "assistant-1",
+        "messages": [
+          {
+            "id": "bpHffdzta0UUIjdH",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "并行"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-A",
+                "state": "output-available",
+                "toolCallId": "call-A"
+              },
+              {
+                "type": "tool-B",
+                "state": "output-error",
+                "toolCallId": "call-B"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174281252,
+        "request": 2
+      }
+    ]
+  },
+  "H3 preliminary": {
+    "transport": "Node",
+    "elapsedMs": 0,
+    "facts": {
+      "preliminary": false,
+      "final": true
+    }
+  },
+  "H4a": {
+    "transport": "direct POST",
+    "elapsedMs": 1018,
+    "requests": [
+      {
+        "at": 1796174281253,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "eboio4YzS95uZzud",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "at": 1796174281761,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "eboio4YzS95uZzud",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "一二三四五六"
+              }
+            ]
+          },
+          {
+            "id": "By6ZnyHyoYrLxN4b",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "statuses": [
+      {
+        "at": 1796174281253,
+        "status": "ready"
+      },
+      {
+        "at": 1796174281253,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174281257,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174281761,
+        "status": "ready"
+      },
+      {
+        "at": 1796174281761,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174281764,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174282270,
+        "status": "ready"
+      }
+    ],
+    "finishes": [
+      {
+        "at": 1796174281761,
+        "messageId": "assistant-1",
+        "isAbort": false
+      },
+      {
+        "at": 1796174282270,
+        "messageId": "assistant-2",
+        "isAbort": false
+      }
+    ],
+    "aborts": [],
+    "snapshots": {
+      "afterSecond": {
+        "at": 1796174281264,
+        "status": "streaming",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "eboio4YzS95uZzud",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          }
+        ],
+        "queue": [
+          {
+            "id": "By6ZnyHyoYrLxN4b",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          }
+        ]
+      },
+      "final": {
+        "at": 1796174282270,
+        "status": "ready",
+        "requests": 2,
+        "messages": [
+          {
+            "id": "eboio4YzS95uZzud",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "一二三四五六"
+              }
+            ]
+          },
+          {
+            "id": "By6ZnyHyoYrLxN4b",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-2",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "一二三四五六"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      }
+    },
+    "timings": {
+      "sends": {
+        "elapsedMs": 1006,
+        "timedOut": false
+      },
+      "finish": {
+        "elapsedMs": 0,
+        "timedOut": false
+      }
+    },
+    "facts": {},
+    "server": [
+      {
+        "event": "request",
+        "at": 1796174281254,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "eboio4YzS95uZzud",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174281760,
+        "request": 1
+      },
+      {
+        "event": "request",
+        "at": 1796174281762,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "eboio4YzS95uZzud",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "一二三四五六"
+              }
+            ]
+          },
+          {
+            "id": "By6ZnyHyoYrLxN4b",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174282270,
+        "request": 2
+      }
+    ]
+  },
+  "H4b": {
+    "transport": "direct POST",
+    "elapsedMs": 1579,
+    "requests": [
+      {
+        "at": 1796174282272,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "bgFb8YJ8JbmNK3BT",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "at": 1796174282835,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "bgFb8YJ8JbmNK3BT",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          },
+          {
+            "id": "JNxuo7GRQlAt2n1w",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "at": 1796174283342,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "bgFb8YJ8JbmNK3BT",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          },
+          {
+            "id": "JNxuo7GRQlAt2n1w",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-2",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "一二三四五六"
+              }
+            ]
+          },
+          {
+            "id": "VWSWrSVXS2M8v3mC",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第三条"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "statuses": [
+      {
+        "at": 1796174282271,
+        "status": "ready"
+      },
+      {
+        "at": 1796174282272,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174282276,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174282283,
+        "status": "ready"
+      },
+      {
+        "at": 1796174282835,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174282838,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174283342,
+        "status": "ready"
+      },
+      {
+        "at": 1796174283342,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174283346,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174283850,
+        "status": "ready"
+      }
+    ],
+    "finishes": [
+      {
+        "at": 1796174282283,
+        "messageId": "assistant-1",
+        "isAbort": true
+      },
+      {
+        "at": 1796174283342,
+        "messageId": "assistant-2",
+        "isAbort": false
+      },
+      {
+        "at": 1796174283850,
+        "messageId": "assistant-3",
+        "isAbort": false
+      }
+    ],
+    "aborts": [
+      {
+        "at": 1796174282282,
+        "request": 1
+      }
+    ],
+    "snapshots": {
+      "afterSecond": {
+        "at": 1796174282282,
+        "status": "streaming",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "bgFb8YJ8JbmNK3BT",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          }
+        ],
+        "queue": [
+          {
+            "id": "JNxuo7GRQlAt2n1w",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          }
+        ]
+      },
+      "afterStop": {
+        "at": 1796174282834,
+        "status": "ready",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "bgFb8YJ8JbmNK3BT",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          }
+        ],
+        "queue": [
+          {
+            "id": "JNxuo7GRQlAt2n1w",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          }
+        ]
+      },
+      "final": {
+        "at": 1796174283850,
+        "status": "ready",
+        "requests": 3,
+        "messages": [
+          {
+            "id": "bgFb8YJ8JbmNK3BT",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          },
+          {
+            "id": "JNxuo7GRQlAt2n1w",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-2",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "一二三四五六"
+              }
+            ]
+          },
+          {
+            "id": "VWSWrSVXS2M8v3mC",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第三条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-3",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "一二三四五六"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      }
+    },
+    "timings": {
+      "stop": {
+        "elapsedMs": 1,
+        "timedOut": false
+      },
+      "third": {
+        "elapsedMs": 1016,
+        "timedOut": false
+      },
+      "sends": {
+        "elapsedMs": 0,
+        "timedOut": false
+      },
+      "finish": {
+        "elapsedMs": 0,
+        "timedOut": false
+      }
+    },
+    "facts": {},
+    "server": [
+      {
+        "event": "request",
+        "at": 1796174282272,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "bgFb8YJ8JbmNK3BT",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "abort",
+        "at": 1796174282282,
+        "request": 1
+      },
+      {
+        "event": "end",
+        "at": 1796174282283,
+        "request": 1
+      },
+      {
+        "event": "request",
+        "at": 1796174282835,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "bgFb8YJ8JbmNK3BT",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          },
+          {
+            "id": "JNxuo7GRQlAt2n1w",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174283342,
+        "request": 2
+      },
+      {
+        "event": "request",
+        "at": 1796174283343,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "bgFb8YJ8JbmNK3BT",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          },
+          {
+            "id": "JNxuo7GRQlAt2n1w",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-2",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "一二三四五六"
+              }
+            ]
+          },
+          {
+            "id": "VWSWrSVXS2M8v3mC",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第三条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174283850,
+        "request": 3
+      }
+    ]
+  },
+  "H4c": {
+    "transport": "direct POST",
+    "elapsedMs": 519,
+    "requests": [
+      {
+        "at": 1796174283851,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "JBmOXZv94uN8Icpj",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "at": 1796174283863,
+        "trigger": "regenerate-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "JBmOXZv94uN8Icpj",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "statuses": [
+      {
+        "at": 1796174283851,
+        "status": "ready"
+      },
+      {
+        "at": 1796174283851,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174283854,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174283862,
+        "status": "ready"
+      },
+      {
+        "at": 1796174283863,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174283865,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174284369,
+        "status": "ready"
+      }
+    ],
+    "finishes": [
+      {
+        "at": 1796174283862,
+        "messageId": "assistant-1",
+        "isAbort": true
+      },
+      {
+        "at": 1796174284369,
+        "messageId": "assistant-2",
+        "isAbort": false
+      }
+    ],
+    "aborts": [
+      {
+        "at": 1796174283862,
+        "request": 1
+      }
+    ],
+    "snapshots": {
+      "afterSecond": {
+        "at": 1796174283862,
+        "status": "streaming",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "JBmOXZv94uN8Icpj",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          }
+        ],
+        "queue": [
+          {
+            "id": "fcj0EOAlc54XgT9C",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          }
+        ]
+      },
+      "final": {
+        "at": 1796174284370,
+        "status": "ready",
+        "requests": 2,
+        "messages": [
+          {
+            "id": "JBmOXZv94uN8Icpj",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-2",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "一二三四五六"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      }
+    },
+    "timings": {
+      "regenerate": {
+        "elapsedMs": 507,
+        "timedOut": false
+      },
+      "sends": {
+        "elapsedMs": 0,
+        "timedOut": false
+      },
+      "finish": {
+        "elapsedMs": 0,
+        "timedOut": false
+      }
+    },
+    "facts": {},
+    "server": [
+      {
+        "event": "request",
+        "at": 1796174283852,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "JBmOXZv94uN8Icpj",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "abort",
+        "at": 1796174283862,
+        "request": 1
+      },
+      {
+        "event": "request",
+        "at": 1796174283863,
+        "trigger": "regenerate-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "JBmOXZv94uN8Icpj",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174283864,
+        "request": 1
+      },
+      {
+        "event": "end",
+        "at": 1796174284369,
+        "request": 2
+      }
+    ]
+  },
+  "H4d": {
+    "transport": "direct POST",
+    "elapsedMs": 512,
+    "requests": [
+      {
+        "at": 1796174284371,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "Gto4EXrtbP4JoxJ2",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "at": 1796174284376,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "Gto4EXrtbP4JoxJ2",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          },
+          {
+            "id": "tMHuZk1n8bBXdM3p",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "statuses": [
+      {
+        "at": 1796174284370,
+        "status": "ready"
+      },
+      {
+        "at": 1796174284370,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174284375,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174284376,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174284380,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174284878,
+        "status": "ready"
+      },
+      {
+        "at": 1796174284881,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174284882,
+        "status": "ready"
+      }
+    ],
+    "finishes": [
+      {
+        "at": 1796174284878,
+        "messageId": "assistant-1",
+        "isAbort": false
+      },
+      {
+        "at": 1796174284882,
+        "messageId": "assistant-2",
+        "isAbort": false
+      }
+    ],
+    "aborts": [],
+    "snapshots": {
+      "afterSecond": {
+        "at": 1796174284382,
+        "status": "streaming",
+        "requests": 2,
+        "messages": [
+          {
+            "id": "Gto4EXrtbP4JoxJ2",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          },
+          {
+            "id": "tMHuZk1n8bBXdM3p",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-2",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      },
+      "final": {
+        "at": 1796174284882,
+        "status": "ready",
+        "requests": 2,
+        "messages": [
+          {
+            "id": "Gto4EXrtbP4JoxJ2",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "一二三四五六"
+              }
+            ]
+          },
+          {
+            "id": "tMHuZk1n8bBXdM3p",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-2",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "一二三四五六"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      }
+    },
+    "timings": {
+      "sends": {
+        "elapsedMs": 501,
+        "timedOut": false
+      },
+      "finish": {
+        "elapsedMs": 0,
+        "timedOut": false
+      }
+    },
+    "facts": {},
+    "server": [
+      {
+        "event": "request",
+        "at": 1796174284371,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "Gto4EXrtbP4JoxJ2",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "request",
+        "at": 1796174284376,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "Gto4EXrtbP4JoxJ2",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第一条"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "streaming",
+                "text": "一"
+              }
+            ]
+          },
+          {
+            "id": "tMHuZk1n8bBXdM3p",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "第二条"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174284878,
+        "request": 1
+      },
+      {
+        "event": "end",
+        "at": 1796174284882,
+        "request": 2
+      }
+    ]
+  },
+  "H5": {
+    "transport": "direct POST",
+    "elapsedMs": 307,
+    "requests": [
+      {
+        "at": 1796174284884,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "bgnwbsgMyzeGLC42",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "statuses": [
+      {
+        "at": 1796174284884,
+        "status": "ready"
+      },
+      {
+        "at": 1796174284884,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174284887,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174284888,
+        "status": "ready"
+      }
+    ],
+    "finishes": [
+      {
+        "at": 1796174284888,
+        "messageId": "assistant-1",
+        "isAbort": false
+      }
+    ],
+    "aborts": [],
+    "snapshots": {
+      "duringDecision": {
+        "at": 1796174284890,
+        "status": "ready",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "bgnwbsgMyzeGLC42",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-getLocation",
+                "state": "output-available",
+                "toolCallId": "call-getLocation"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      },
+      "final": {
+        "at": 1796174285189,
+        "status": "ready",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "bgnwbsgMyzeGLC42",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-getLocation",
+                "state": "output-available",
+                "toolCallId": "call-getLocation"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      }
+    },
+    "timings": {
+      "stop": {
+        "elapsedMs": 0,
+        "timedOut": false
+      },
+      "send": {
+        "elapsedMs": 300,
+        "timedOut": false
+      }
+    },
+    "facts": {
+      "decisionStartedAt": 1796174284888,
+      "stopStartedAt": 1796174284890,
+      "decisionEndedAt": 1796174285189
+    },
+    "server": [
+      {
+        "event": "request",
+        "at": 1796174284885,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "bgnwbsgMyzeGLC42",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174284888,
+        "request": 1
+      }
+    ]
+  },
+  "H5 control": {
+    "transport": "direct POST",
+    "elapsedMs": 611,
+    "requests": [
+      {
+        "at": 1796174285191,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "VrXN5bHeFb4U5zrE",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "at": 1796174285497,
+        "trigger": "submit-message",
+        "messageId": "assistant-1",
+        "messages": [
+          {
+            "id": "VrXN5bHeFb4U5zrE",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-getLocation",
+                "state": "output-available",
+                "toolCallId": "call-getLocation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "statuses": [
+      {
+        "at": 1796174285190,
+        "status": "ready"
+      },
+      {
+        "at": 1796174285191,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174285195,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174285195,
+        "status": "ready"
+      },
+      {
+        "at": 1796174285496,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174285500,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174285501,
+        "status": "ready"
+      }
+    ],
+    "finishes": [
+      {
+        "at": 1796174285195,
+        "messageId": "assistant-1",
+        "isAbort": false
+      },
+      {
+        "at": 1796174285501,
+        "messageId": "assistant-1",
+        "isAbort": false
+      }
+    ],
+    "aborts": [],
+    "snapshots": {
+      "duringDecision": {
+        "at": 1796174285196,
+        "status": "ready",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "VrXN5bHeFb4U5zrE",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-getLocation",
+                "state": "output-available",
+                "toolCallId": "call-getLocation"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      },
+      "final": {
+        "at": 1796174285801,
+        "status": "ready",
+        "requests": 2,
+        "messages": [
+          {
+            "id": "VrXN5bHeFb4U5zrE",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-getLocation",
+                "state": "output-available",
+                "toolCallId": "call-getLocation"
+              },
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "已收到工具响应。"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      }
+    },
+    "timings": {
+      "send": {
+        "elapsedMs": 605,
+        "timedOut": false
+      },
+      "finish": {
+        "elapsedMs": 0,
+        "timedOut": false
+      }
+    },
+    "facts": {
+      "decisionStartedAt": 1796174285195,
+      "decisionEndedAt": 1796174285496
+    },
+    "server": [
+      {
+        "event": "request",
+        "at": 1796174285191,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "VrXN5bHeFb4U5zrE",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174285195,
+        "request": 1
+      },
+      {
+        "event": "request",
+        "at": 1796174285497,
+        "trigger": "submit-message",
+        "messageId": "assistant-1",
+        "messages": [
+          {
+            "id": "VrXN5bHeFb4U5zrE",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "定位"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-getLocation",
+                "state": "output-available",
+                "toolCallId": "call-getLocation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174285501,
+        "request": 2
+      }
+    ]
+  },
+  "H6a": {
+    "transport": "Node",
+    "elapsedMs": 6,
+    "timings": {
+      "generation": {
+        "elapsedMs": 4,
+        "timedOut": false
+      }
+    },
+    "facts": {
+      "calls": 1,
+      "executions": 1,
+      "partials": [],
+      "steps": 1,
+      "outputError": "AI_NoOutputGeneratedError"
+    }
+  },
+  "H6b": {
+    "transport": "Node",
+    "elapsedMs": 2,
+    "timings": {
+      "generation": {
+        "elapsedMs": 2,
+        "timedOut": false
+      }
+    },
+    "facts": {
+      "calls": 2,
+      "executions": 1,
+      "partials": [],
+      "steps": 2,
+      "output": {
+        "city": "杭州",
+        "degrees": 23,
+        "unit": "C"
+      },
+      "schemaValid": true
+    }
+  },
+  "H6c": {
+    "transport": "Node",
+    "elapsedMs": 44,
+    "timings": {
+      "generation": {
+        "elapsedMs": 43,
+        "timedOut": false
+      }
+    },
+    "facts": {
+      "calls": 2,
+      "executions": 1,
+      "partials": [
+        {
+          "city": "杭州"
+        },
+        {
+          "city": "杭州",
+          "degrees": 23
+        },
+        {
+          "city": "杭州",
+          "degrees": 23,
+          "unit": "C"
+        }
+      ],
+      "steps": 2,
+      "output": {
+        "city": "杭州",
+        "degrees": 23,
+        "unit": "C"
+      },
+      "schemaValid": true
+    }
+  },
+  "H7a": {
+    "transport": "direct POST",
+    "elapsedMs": 11,
+    "requests": [
+      {
+        "at": 1796174285855,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "zrYNXLaNO4zTxKLV",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "需要审批"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "at": 1796174285860,
+        "trigger": "submit-message",
+        "messageId": "assistant-1",
+        "messages": [
+          {
+            "id": "zrYNXLaNO4zTxKLV",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "需要审批"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-approve",
+                "state": "approval-responded",
+                "toolCallId": "call-approve"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "statuses": [
+      {
+        "at": 1796174285855,
+        "status": "ready"
+      },
+      {
+        "at": 1796174285855,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174285859,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174285859,
+        "status": "ready"
+      },
+      {
+        "at": 1796174285860,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174285862,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174285864,
+        "status": "ready"
+      }
+    ],
+    "finishes": [
+      {
+        "at": 1796174285859,
+        "messageId": "assistant-1",
+        "isAbort": false
+      },
+      {
+        "at": 1796174285864,
+        "messageId": "assistant-1",
+        "isAbort": false
+      }
+    ],
+    "aborts": [],
+    "snapshots": {
+      "beforeApproval": {
+        "at": 1796174285859,
+        "status": "ready",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "zrYNXLaNO4zTxKLV",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "需要审批"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-approve",
+                "state": "approval-requested",
+                "toolCallId": "call-approve"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      },
+      "final": {
+        "at": 1796174285866,
+        "status": "ready",
+        "requests": 2,
+        "messages": [
+          {
+            "id": "zrYNXLaNO4zTxKLV",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "需要审批"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-approve",
+                "state": "output-available",
+                "toolCallId": "call-approve"
+              },
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "已收到工具响应。"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      }
+    },
+    "timings": {
+      "send": {
+        "elapsedMs": 5,
+        "timedOut": false
+      },
+      "approval": {
+        "elapsedMs": 0,
+        "timedOut": false
+      },
+      "finish": {
+        "elapsedMs": 5,
+        "timedOut": false
+      }
+    },
+    "facts": {},
+    "server": [
+      {
+        "event": "request",
+        "at": 1796174285855,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "zrYNXLaNO4zTxKLV",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "需要审批"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174285859,
+        "request": 1
+      },
+      {
+        "event": "request",
+        "at": 1796174285860,
+        "trigger": "submit-message",
+        "messageId": "assistant-1",
+        "messages": [
+          {
+            "id": "zrYNXLaNO4zTxKLV",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "需要审批"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-approve",
+                "state": "approval-responded",
+                "toolCallId": "call-approve"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "execute",
+        "at": 1796174285861,
+        "request": 2
+      },
+      {
+        "event": "end",
+        "at": 1796174285864,
+        "request": 2
+      }
+    ]
+  },
+  "H7b": {
+    "transport": "direct POST",
+    "elapsedMs": 8,
+    "requests": [
+      {
+        "at": 1796174285866,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "uYoXm1Gv2KXpPNWE",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "需要审批"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "at": 1796174285869,
+        "trigger": "submit-message",
+        "messageId": "assistant-1",
+        "messages": [
+          {
+            "id": "uYoXm1Gv2KXpPNWE",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "需要审批"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-approve",
+                "state": "approval-responded",
+                "toolCallId": "call-approve"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "statuses": [
+      {
+        "at": 1796174285866,
+        "status": "ready"
+      },
+      {
+        "at": 1796174285866,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174285868,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174285869,
+        "status": "ready"
+      },
+      {
+        "at": 1796174285869,
+        "status": "submitted"
+      },
+      {
+        "at": 1796174285871,
+        "status": "streaming"
+      },
+      {
+        "at": 1796174285872,
+        "status": "ready"
+      }
+    ],
+    "finishes": [
+      {
+        "at": 1796174285869,
+        "messageId": "assistant-1",
+        "isAbort": false
+      },
+      {
+        "at": 1796174285872,
+        "messageId": "assistant-1",
+        "isAbort": false
+      }
+    ],
+    "aborts": [],
+    "snapshots": {
+      "beforeApproval": {
+        "at": 1796174285869,
+        "status": "ready",
+        "requests": 1,
+        "messages": [
+          {
+            "id": "uYoXm1Gv2KXpPNWE",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "需要审批"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-approve",
+                "state": "approval-requested",
+                "toolCallId": "call-approve"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      },
+      "final": {
+        "at": 1796174285873,
+        "status": "ready",
+        "requests": 2,
+        "messages": [
+          {
+            "id": "uYoXm1Gv2KXpPNWE",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "需要审批"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-approve",
+                "state": "output-denied",
+                "toolCallId": "call-approve"
+              },
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "text",
+                "state": "done",
+                "text": "已收到工具响应。"
+              }
+            ]
+          }
+        ],
+        "queue": []
+      }
+    },
+    "timings": {
+      "send": {
+        "elapsedMs": 3,
+        "timedOut": false
+      },
+      "approval": {
+        "elapsedMs": 0,
+        "timedOut": false
+      },
+      "finish": {
+        "elapsedMs": 4,
+        "timedOut": false
+      }
+    },
+    "facts": {},
+    "server": [
+      {
+        "event": "request",
+        "at": 1796174285866,
+        "trigger": "submit-message",
+        "messageId": null,
+        "messages": [
+          {
+            "id": "uYoXm1Gv2KXpPNWE",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "需要审批"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174285868,
+        "request": 1
+      },
+      {
+        "event": "request",
+        "at": 1796174285869,
+        "trigger": "submit-message",
+        "messageId": "assistant-1",
+        "messages": [
+          {
+            "id": "uYoXm1Gv2KXpPNWE",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "需要审批"
+              }
+            ]
+          },
+          {
+            "id": "assistant-1",
+            "role": "assistant",
+            "parts": [
+              {
+                "type": "step-start"
+              },
+              {
+                "type": "tool-approve",
+                "state": "approval-responded",
+                "toolCallId": "call-approve"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "end",
+        "at": 1796174285872,
+        "request": 2
+      }
+    ]
+  }
+}
