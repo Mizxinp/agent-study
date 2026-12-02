@@ -44,7 +44,9 @@ pnpm analyze
 unshare -rn sh -c 'ip link set lo up && pnpm test'
 ```
 
-常规测试连续运行三次，每次通过 17 项。loopback-only 首次运行中 H4b 的一段计时异常延长至约 152 秒，Vitest 退出 1。随后在相同隔离条件下连续两次通过 17 项，退出 0。其他复现命令退出码均为 0。另以缺文件、非法 JSON 和错误结构验证 analyze，各退出 1。
+常规测试连续运行三次，每次通过 17 项。loopback-only 首次运行中 H4b 的一段计时异常延长至约 152 秒，Vitest 退出 1。随后在相同隔离条件下连续两次通过 17 项，退出 0。其他复现命令退出码均为 0。
+
+独立复验（全新 detached checkout，`pnpm install --frozen-lockfile` 后）：install / test / typecheck / build / analyze 退出码均为 0；在 `unshare -rn`（`ip link set lo up`，`pnpm install --frozen-lockfile --offline` 使用本机 pnpm store）内五条命令同样均为 0；另在常规网络下连续 8 次、loopback-only 下连续 5 次 `pnpm test`，13 次全部通过 17 项，未复现上述约 152 秒的异常，原因仍未确定（怀疑是当时云机调度停顿，未证实）。另以缺文件、非法 JSON 和错误结构验证 analyze，各退出 1。
 
 ## 与任务书及文档的对照
 
