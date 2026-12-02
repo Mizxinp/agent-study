@@ -1,0 +1,64 @@
+{
+  "H3b": {
+    "runId": "1f2e8f3e-fd1c-49c0-9cdc-b0e26498d059",
+    "browser": "Playwright Chromium 159.0.8154.6",
+    "elapsedMs": 931,
+    "server": [
+      {
+        "id": "a51adbc9-1f3b-4f7d-8dcb-27c44db1bb3e",
+        "scenario": "H3b",
+        "method": "GET",
+        "event": "start",
+        "at": 1796225284705
+      },
+      {
+        "id": "a51adbc9-1f3b-4f7d-8dcb-27c44db1bb3e",
+        "scenario": "H3b",
+        "method": "GET",
+        "event": "end",
+        "at": 1796225285087,
+        "status": 204,
+        "aborted": false
+      }
+    ],
+    "method": "Playwright + next dev",
+    "probe": {
+      "chat": {
+        "a": [
+          {
+            "at": 368.19999999552965,
+            "status": "ready",
+            "text": "",
+            "assistants": 0
+          },
+          {
+            "at": 370.29999999701977,
+            "status": "ready",
+            "text": "",
+            "assistants": 0
+          }
+        ]
+      },
+      "objects": {},
+      "finishes": [],
+      "requests": [
+        {
+          "at": 371.69999999552965,
+          "method": "GET",
+          "abortedAt": 371.69999999552965,
+          "error": "AbortError: signal is aborted without reason"
+        },
+        {
+          "at": 374.69999999552965,
+          "method": "GET"
+        }
+      ],
+      "lifecycle": [
+        "a:mount",
+        "a:unmount",
+        "a:mount"
+      ],
+      "close": 0
+    }
+  }
+}

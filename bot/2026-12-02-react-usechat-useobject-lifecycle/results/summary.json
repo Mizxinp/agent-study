@@ -1,0 +1,841 @@
+{
+  "H1a": {
+    "conclusion": "支持",
+    "reason": "在流式中卸载并返回，核对中止、块数和返回状态",
+    "method": "Playwright + next start",
+    "elapsedMs": 1263,
+    "post": 1,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      true
+    ],
+    "chunks": [
+      [
+        4,
+        20
+      ]
+    ],
+    "peak": 1,
+    "statuses": [
+      "ready",
+      "submitted",
+      "streaming",
+      "ready"
+    ],
+    "beforeLength": 12,
+    "finalLength": 0,
+    "readyLength": 0,
+    "commits": 7,
+    "textChanges": 4,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H1b": {
+    "conclusion": "支持",
+    "reason": "在流式中卸载并返回，核对中止、块数和返回状态",
+    "method": "Playwright + next start",
+    "elapsedMs": 2441,
+    "post": 1,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      false
+    ],
+    "chunks": [
+      [
+        20,
+        20
+      ]
+    ],
+    "peak": 1,
+    "statuses": [
+      "ready",
+      "submitted",
+      "streaming",
+      "ready"
+    ],
+    "beforeLength": 12,
+    "finalLength": 80,
+    "readyLength": 80,
+    "commits": 7,
+    "textChanges": 4,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H2 plain": {
+    "conclusion": "记录",
+    "reason": "记录无节流的提交次数及 ready 时的文本长度",
+    "method": "Playwright + next start",
+    "elapsedMs": 1368,
+    "post": 1,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      false
+    ],
+    "chunks": [
+      [
+        50,
+        50
+      ]
+    ],
+    "peak": 1,
+    "statuses": [
+      "ready",
+      "submitted",
+      "streaming",
+      "ready"
+    ],
+    "finalLength": 200,
+    "readyLength": 200,
+    "commits": 53,
+    "textChanges": 50,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H2 throttle": {
+    "conclusion": "支持",
+    "reason": "比较提交次数，检查第一次回到 ready 时的完整文本",
+    "method": "Playwright + next start",
+    "elapsedMs": 1345,
+    "post": 1,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      false
+    ],
+    "chunks": [
+      [
+        50,
+        50
+      ]
+    ],
+    "peak": 1,
+    "statuses": [
+      "ready",
+      "submitted",
+      "streaming",
+      "ready"
+    ],
+    "finalLength": 200,
+    "readyLength": 200,
+    "commits": 14,
+    "textChanges": 11,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H2 shared": {
+    "conclusion": "记录",
+    "reason": "同一时刻快照长度不同的样本 30/34",
+    "method": "Playwright + next start",
+    "elapsedMs": 1404,
+    "post": 1,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      false
+    ],
+    "chunks": [
+      [
+        50,
+        50
+      ]
+    ],
+    "peak": 1,
+    "statuses": [
+      "ready",
+      "submitted",
+      "streaming",
+      "ready"
+    ],
+    "finalLength": 200,
+    "readyLength": 200,
+    "commits": 53,
+    "textChanges": 50,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H3a": {
+    "conclusion": "支持",
+    "reason": "挂载时 GET 及空续接期间的状态序列",
+    "method": "Playwright + next start",
+    "elapsedMs": 503,
+    "post": 0,
+    "get": 1,
+    "getAttempts": 1,
+    "getAborted": [
+      false
+    ],
+    "getClientAborted": [
+      false
+    ],
+    "postAborted": [],
+    "chunks": [],
+    "peak": 0,
+    "statuses": [
+      "ready"
+    ],
+    "finalLength": 0,
+    "commits": 1,
+    "textChanges": 0,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H3b": {
+    "conclusion": "记录",
+    "reason": "分别记录浏览器 fetch 尝试、服务端收到的 GET 和中止信号",
+    "method": "Playwright + next dev",
+    "elapsedMs": 931,
+    "post": 0,
+    "get": 1,
+    "getAttempts": 2,
+    "getAborted": [
+      false
+    ],
+    "getClientAborted": [
+      true,
+      false
+    ],
+    "postAborted": [],
+    "chunks": [],
+    "peak": 0,
+    "statuses": [
+      "ready"
+    ],
+    "finalLength": 0,
+    "commits": 2,
+    "textChanges": 0,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H3c": {
+    "conclusion": "不支持",
+    "reason": "断开后由 visibilitychange 触发一次续接，检查完整文本和助手消息数",
+    "method": "Playwright + next start",
+    "elapsedMs": 1817,
+    "post": 1,
+    "get": 1,
+    "getAttempts": 1,
+    "getAborted": [
+      false
+    ],
+    "getClientAborted": [
+      false
+    ],
+    "postAborted": [
+      false
+    ],
+    "chunks": [
+      [
+        12,
+        12
+      ]
+    ],
+    "peak": 1,
+    "statuses": [
+      "ready",
+      "submitted",
+      "streaming",
+      "ready"
+    ],
+    "beforeLength": 12,
+    "finalLength": 48,
+    "readyLength": 48,
+    "commits": 15,
+    "textChanges": 12,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H3d HTTP": {
+    "conclusion": "支持",
+    "reason": "HTTP 500 或正常完成后无额外 GET",
+    "method": "Playwright + next start",
+    "elapsedMs": 869,
+    "post": 1,
+    "get": 1,
+    "getAttempts": 1,
+    "getAborted": [
+      false
+    ],
+    "getClientAborted": [
+      false
+    ],
+    "postAborted": [
+      false
+    ],
+    "chunks": [
+      null
+    ],
+    "peak": 1,
+    "statuses": [
+      "ready",
+      "submitted",
+      "error"
+    ],
+    "finalLength": 0,
+    "commits": 3,
+    "textChanges": 0,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H3d ready": {
+    "conclusion": "支持",
+    "reason": "HTTP 500 或正常完成后无额外 GET",
+    "method": "Playwright + next start",
+    "elapsedMs": 1945,
+    "post": 1,
+    "get": 1,
+    "getAttempts": 1,
+    "getAborted": [
+      false
+    ],
+    "getClientAborted": [
+      false
+    ],
+    "postAborted": [
+      false
+    ],
+    "chunks": [
+      [
+        12,
+        12
+      ]
+    ],
+    "peak": 1,
+    "statuses": [
+      "ready",
+      "submitted",
+      "streaming",
+      "ready"
+    ],
+    "finalLength": 48,
+    "readyLength": 48,
+    "commits": 16,
+    "textChanges": 12,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H3e replay": {
+    "conclusion": "记录",
+    "reason": "续接 GET 1 次，断开时长度 24，最终长度 24，前缀保留 false",
+    "method": "Playwright + next start",
+    "elapsedMs": 1866,
+    "post": 1,
+    "get": 2,
+    "getAttempts": 2,
+    "getAborted": [
+      false,
+      false
+    ],
+    "getClientAborted": [
+      false,
+      false
+    ],
+    "postAborted": [
+      false
+    ],
+    "chunks": [
+      [
+        6,
+        12
+      ]
+    ],
+    "peak": 1,
+    "statuses": [
+      "ready",
+      "submitted",
+      "streaming",
+      "error",
+      "streaming",
+      "ready"
+    ],
+    "beforeLength": 12,
+    "finalLength": 24,
+    "readyLength": 24,
+    "commits": 18,
+    "textChanges": 13,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H3e append": {
+    "conclusion": "记录",
+    "reason": "续接 GET 1 次，断开时长度 24，最终长度 48，前缀保留 true",
+    "method": "Playwright + next start",
+    "elapsedMs": 1788,
+    "post": 1,
+    "get": 2,
+    "getAttempts": 2,
+    "getAborted": [
+      false,
+      false
+    ],
+    "getClientAborted": [
+      false,
+      false
+    ],
+    "postAborted": [
+      false
+    ],
+    "chunks": [
+      [
+        6,
+        12
+      ]
+    ],
+    "peak": 1,
+    "statuses": [
+      "ready",
+      "submitted",
+      "streaming",
+      "error",
+      "streaming",
+      "ready"
+    ],
+    "beforeLength": 12,
+    "finalLength": 48,
+    "readyLength": 48,
+    "commits": 17,
+    "textChanges": 12,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H4a": {
+    "conclusion": "支持",
+    "reason": "部分对象照常渲染，最终 schema 错误只经 onFinish 交付",
+    "method": "Playwright + next start",
+    "elapsedMs": 903,
+    "post": 1,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      false
+    ],
+    "chunks": [
+      null
+    ],
+    "peak": 1,
+    "statuses": [],
+    "commits": 0,
+    "textChanges": 0,
+    "finishes": [
+      {
+        "at": 767.7000000029802,
+        "error": "AI_TypeValidationError"
+      }
+    ],
+    "finalObject": {
+      "label": "first",
+      "value": "invalid"
+    },
+    "close": 0,
+    "timedOut": false
+  },
+  "H4b overlap": {
+    "conclusion": "支持",
+    "reason": "核对首请求 abort、服务端峰值、两次 onFinish 和最终对象",
+    "method": "Playwright + next start",
+    "elapsedMs": 1143,
+    "post": 2,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      false,
+      false
+    ],
+    "chunks": [
+      null,
+      null
+    ],
+    "peak": 2,
+    "statuses": [],
+    "commits": 0,
+    "textChanges": 0,
+    "finishes": [
+      {
+        "at": 639.5,
+        "object": {
+          "label": "first",
+          "value": 7
+        }
+      },
+      {
+        "at": 1008,
+        "object": {
+          "label": "second",
+          "value": 7
+        }
+      }
+    ],
+    "finalObject": {
+      "label": "second",
+      "value": 7
+    },
+    "close": 0,
+    "timedOut": false
+  },
+  "H4b stop": {
+    "conclusion": "支持",
+    "reason": "核对首请求 abort、服务端峰值、两次 onFinish 和最终对象",
+    "method": "Playwright + next start",
+    "elapsedMs": 1174,
+    "post": 2,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      true,
+      false
+    ],
+    "chunks": [
+      null,
+      null
+    ],
+    "peak": 2,
+    "statuses": [],
+    "commits": 0,
+    "textChanges": 0,
+    "finishes": [
+      {
+        "at": 1040.8999999985099,
+        "object": {
+          "label": "second",
+          "value": 7
+        }
+      }
+    ],
+    "finalObject": {
+      "label": "second",
+      "value": 7
+    },
+    "close": 0,
+    "timedOut": false
+  },
+  "H4c": {
+    "conclusion": "支持",
+    "reason": "相同 id 共享流中 object，B 的 isLoading 始终为 false",
+    "method": "Playwright + next start",
+    "elapsedMs": 771,
+    "post": 1,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      false
+    ],
+    "chunks": [
+      null
+    ],
+    "peak": 1,
+    "statuses": [],
+    "commits": 0,
+    "textChanges": 0,
+    "finishes": [
+      {
+        "at": 639.1000000014901,
+        "object": {
+          "label": "first",
+          "value": 7
+        }
+      }
+    ],
+    "finalObject": {
+      "label": "first",
+      "value": 7
+    },
+    "close": 0,
+    "timedOut": false
+  },
+  "H4d": {
+    "conclusion": "支持",
+    "reason": "stop 中止请求并保留已渲染的部分对象",
+    "method": "Playwright + next start",
+    "elapsedMs": 494,
+    "post": 1,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      true
+    ],
+    "chunks": [
+      null
+    ],
+    "peak": 1,
+    "statuses": [],
+    "commits": 0,
+    "textChanges": 0,
+    "finishes": [],
+    "finalObject": {
+      "label": ""
+    },
+    "close": 0,
+    "timedOut": false
+  },
+  "H5 choice enum": {
+    "conclusion": "支持",
+    "reason": "浏览器 fetch 与服务端原文一致，检查外层字段和客户端校验",
+    "method": "Playwright + next start",
+    "elapsedMs": 961,
+    "post": 2,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      false,
+      false
+    ],
+    "chunks": [
+      null,
+      null
+    ],
+    "peak": 1,
+    "statuses": [],
+    "commits": 0,
+    "textChanges": 0,
+    "finishes": [
+      {
+        "at": 490.79999999701977,
+        "error": "AI_TypeValidationError"
+      }
+    ],
+    "finalObject": {
+      "result": "red"
+    },
+    "close": 0,
+    "timedOut": false
+  },
+  "H5 choice result": {
+    "conclusion": "支持",
+    "reason": "浏览器 fetch 与服务端原文一致，检查外层字段和客户端校验",
+    "method": "Playwright + next start",
+    "elapsedMs": 951,
+    "post": 2,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      false,
+      false
+    ],
+    "chunks": [
+      null,
+      null
+    ],
+    "peak": 1,
+    "statuses": [],
+    "commits": 0,
+    "textChanges": 0,
+    "finishes": [
+      {
+        "at": 481.40000000596046,
+        "object": {
+          "result": "red"
+        }
+      }
+    ],
+    "finalObject": {
+      "result": "red"
+    },
+    "close": 0,
+    "timedOut": false
+  },
+  "H5 array": {
+    "conclusion": "支持",
+    "reason": "浏览器 fetch 与服务端原文一致，检查外层字段和客户端校验",
+    "method": "Playwright + next start",
+    "elapsedMs": 2599,
+    "post": 2,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      false,
+      false
+    ],
+    "chunks": [
+      null,
+      null
+    ],
+    "peak": 1,
+    "statuses": [],
+    "commits": 0,
+    "textChanges": 0,
+    "finishes": [
+      {
+        "at": 1327.8999999985099,
+        "object": {
+          "elements": [
+            {
+              "label": "first",
+              "value": 7
+            },
+            {
+              "label": "first",
+              "value": 7
+            }
+          ]
+        }
+      }
+    ],
+    "finalObject": {
+      "elements": [
+        {
+          "label": "first",
+          "value": 7
+        },
+        {
+          "label": "first",
+          "value": 7
+        }
+      ]
+    },
+    "close": 0,
+    "timedOut": false
+  },
+  "H6a": {
+    "conclusion": "支持",
+    "reason": "组件卸载后的 close 次数",
+    "method": "Playwright + next start",
+    "elapsedMs": 197,
+    "post": 0,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [],
+    "chunks": [],
+    "peak": 0,
+    "statuses": [
+      "ready"
+    ],
+    "finalLength": 0,
+    "commits": 1,
+    "textChanges": 0,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H6b": {
+    "conclusion": "支持",
+    "reason": "外部 Chat dispose 完成后的 close 次数",
+    "method": "Playwright + next start",
+    "elapsedMs": 215,
+    "post": 0,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [],
+    "chunks": [],
+    "peak": 0,
+    "statuses": [
+      "ready"
+    ],
+    "finalLength": 0,
+    "commits": 1,
+    "textChanges": 0,
+    "finishes": [],
+    "close": 1,
+    "timedOut": false
+  },
+  "H3c fixture": {
+    "conclusion": "支持",
+    "reason": "断开后由 visibilitychange 触发一次续接，检查完整文本和助手消息数",
+    "method": "Playwright + next start",
+    "elapsedMs": 2217,
+    "post": 1,
+    "get": 2,
+    "getAttempts": 2,
+    "getAborted": [
+      false,
+      false
+    ],
+    "getClientAborted": [
+      false,
+      false
+    ],
+    "postAborted": [
+      false
+    ],
+    "chunks": [
+      [
+        6,
+        12
+      ]
+    ],
+    "peak": 1,
+    "statuses": [
+      "ready",
+      "submitted",
+      "streaming",
+      "error",
+      "streaming",
+      "ready"
+    ],
+    "beforeLength": 12,
+    "finalLength": 48,
+    "readyLength": 48,
+    "commits": 25,
+    "textChanges": 19,
+    "finishes": [],
+    "close": 0,
+    "timedOut": false
+  },
+  "H5 wire Node": {
+    "conclusion": "支持",
+    "reason": "直接调用 POST 验证 SDK 输出的两种外层字段",
+    "method": "Node direct POST",
+    "elapsedMs": 92,
+    "post": 2,
+    "get": 0,
+    "getAttempts": 0,
+    "getAborted": [],
+    "getClientAborted": [],
+    "postAborted": [
+      false,
+      false
+    ],
+    "chunks": [
+      null,
+      null
+    ],
+    "peak": 1,
+    "statuses": [],
+    "commits": 0,
+    "textChanges": 0,
+    "timedOut": false
+  }
+}

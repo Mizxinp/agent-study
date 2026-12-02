@@ -1,0 +1,119 @@
+{
+  "H5 wire Node": {
+    "method": "Node direct POST",
+    "runId": "d362ef32-d874-41de-aa1f-7d18bde9c5cd",
+    "elapsedMs": 92,
+    "server": [
+      {
+        "id": "96066098-c6e6-4305-848b-be44edcf6997",
+        "scenario": "H5 choice result",
+        "method": "POST",
+        "event": "start",
+        "at": 1796225485561
+      },
+      {
+        "id": "96066098-c6e6-4305-848b-be44edcf6997",
+        "scenario": "H5 choice result",
+        "method": "POST",
+        "event": "model",
+        "at": 1796225485586,
+        "label": "node",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {
+            "result": {
+              "type": "string",
+              "enum": [
+                "red",
+                "blue"
+              ]
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "id": "96066098-c6e6-4305-848b-be44edcf6997",
+        "scenario": "H5 choice result",
+        "method": "POST",
+        "event": "end",
+        "at": 1796225485610,
+        "label": "node",
+        "status": 200,
+        "text": "{\"result\":\"red\"}",
+        "reason": "complete",
+        "aborted": false
+      },
+      {
+        "id": "eab24c9a-9c76-4b62-ba5a-844249ca58d2",
+        "scenario": "H5 array",
+        "method": "POST",
+        "event": "start",
+        "at": 1796225485610
+      },
+      {
+        "id": "eab24c9a-9c76-4b62-ba5a-844249ca58d2",
+        "scenario": "H5 array",
+        "method": "POST",
+        "event": "model",
+        "at": 1796225485615,
+        "label": "node",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {
+            "elements": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "label",
+                  "value"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "elements"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "id": "eab24c9a-9c76-4b62-ba5a-844249ca58d2",
+        "scenario": "H5 array",
+        "method": "POST",
+        "event": "end",
+        "at": 1796225485620,
+        "label": "node",
+        "status": 200,
+        "text": "{\"elements\":[{\"label\":\"node\",\"value\":7},{\"label\":\"node\",\"value\":7}]}",
+        "reason": "complete",
+        "aborted": false
+      }
+    ],
+    "wire": [
+      {
+        "status": 200,
+        "text": "{\"result\":\"red\"}"
+      },
+      {
+        "status": 200,
+        "text": "{\"elements\":[{\"label\":\"node\",\"value\":7},{\"label\":\"node\",\"value\":7}]}"
+      }
+    ]
+  }
+}
