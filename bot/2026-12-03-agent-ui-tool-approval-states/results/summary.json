@@ -1,0 +1,293 @@
+{
+  "H1": {
+    "conclusion": "记录",
+    "metrics": {
+      "runs": [
+        {
+          "throttle": null,
+          "commits": 5,
+          "tools": [
+            {
+              "name": "policyAllow",
+              "pendingCommits": 0,
+              "final": {
+                "name": "policyAllow",
+                "state": "output-available",
+                "automatic": true,
+                "approved": true,
+                "reason": "Allow policy",
+                "signature": true,
+                "output": {
+                  "ok": true
+                }
+              },
+              "execute": 1
+            },
+            {
+              "name": "policyDeny",
+              "pendingCommits": 0,
+              "final": {
+                "name": "policyDeny",
+                "state": "output-denied",
+                "automatic": true,
+                "approved": false,
+                "reason": "Deny policy",
+                "signature": false
+              },
+              "execute": 0
+            }
+          ]
+        },
+        {
+          "throttle": 50,
+          "commits": 8,
+          "tools": [
+            {
+              "name": "policyAllow",
+              "pendingCommits": 1,
+              "final": {
+                "name": "policyAllow",
+                "state": "output-available",
+                "automatic": true,
+                "approved": true,
+                "reason": "Allow policy",
+                "signature": true,
+                "output": {
+                  "ok": true
+                }
+              },
+              "execute": 1
+            },
+            {
+              "name": "policyDeny",
+              "pendingCommits": 1,
+              "final": {
+                "name": "policyDeny",
+                "state": "output-denied",
+                "automatic": true,
+                "approved": false,
+                "reason": "Deny policy",
+                "signature": false
+              },
+              "execute": 0
+            }
+          ]
+        }
+      ],
+      "chunks": [
+        {
+          "call": "call-policyAllow",
+          "gap": 0
+        },
+        {
+          "call": "call-policyDeny",
+          "gap": 0
+        }
+      ]
+    }
+  },
+  "H2": {
+    "conclusion": "支持",
+    "metrics": {
+      "rejectVisible": true,
+      "posts": 1,
+      "sequence": [
+        {
+          "state": "approval-requested",
+          "approved": null,
+          "automatic": true
+        },
+        {
+          "state": "approval-responded",
+          "approved": false,
+          "automatic": true
+        },
+        {
+          "state": "output-available",
+          "approved": true,
+          "automatic": true
+        }
+      ]
+    }
+  },
+  "H3": {
+    "conclusion": "支持",
+    "metrics": {
+      "prompt": {
+        "calls": 0,
+        "requests": 0,
+        "responses": 0,
+        "results": 0
+      },
+      "execute": 0,
+      "approveVisible": true,
+      "oldState": "approval-requested"
+    }
+  },
+  "H4": {
+    "conclusion": "记录",
+    "metrics": {
+      "state": "approval-responded",
+      "approved": true,
+      "newPosts": 0,
+      "posts": 3,
+      "execute": 0,
+      "converted": {
+        "calls": 1,
+        "requests": 1,
+        "responses": 1,
+        "results": 0
+      },
+      "mockCalls": 0,
+      "mockPrompt": null,
+      "errors": [
+        "AI_MissingToolResultsError"
+      ]
+    }
+  },
+  "H5": {
+    "conclusion": "支持",
+    "metrics": {
+      "manual": {
+        "posts": 1,
+        "execute": 0,
+        "state": "approval-responded"
+      },
+      "resume": {
+        "posts": 2,
+        "execute": 1,
+        "state": "output-available"
+      }
+    }
+  },
+  "H6": {
+    "conclusion": "支持",
+    "metrics": {
+      "mixed": {
+        "first": [
+          {
+            "name": "lookup",
+            "state": "output-available"
+          },
+          {
+            "name": "deleteAsset",
+            "state": "approval-requested"
+          }
+        ],
+        "posts": 2,
+        "counts": [
+          {
+            "lookup": 1,
+            "deleteAsset": 0
+          },
+          {
+            "lookup": 0,
+            "deleteAsset": 1
+          }
+        ],
+        "final": [
+          {
+            "name": "lookup",
+            "state": "output-available"
+          },
+          {
+            "name": "deleteAsset",
+            "state": "output-available"
+          }
+        ]
+      },
+      "batch": {
+        "first": [
+          {
+            "name": "deleteAsset",
+            "state": "approval-requested"
+          },
+          {
+            "name": "archiveAsset",
+            "state": "approval-requested"
+          }
+        ],
+        "posts": 2,
+        "counts": [
+          {
+            "deleteAsset": 0,
+            "archiveAsset": 0
+          },
+          {
+            "deleteAsset": 1,
+            "archiveAsset": 1
+          }
+        ],
+        "final": [
+          {
+            "name": "deleteAsset",
+            "state": "output-available"
+          },
+          {
+            "name": "archiveAsset",
+            "state": "output-available"
+          }
+        ],
+        "postsAfterFirstApproval": 1,
+        "afterFirstApproval": [
+          {
+            "name": "deleteAsset",
+            "state": "approval-responded"
+          },
+          {
+            "name": "archiveAsset",
+            "state": "approval-requested"
+          }
+        ]
+      }
+    }
+  },
+  "H7": {
+    "conclusion": "支持",
+    "metrics": {
+      "outputs": [
+        {
+          "name": "zero",
+          "output": 0,
+          "result": false,
+          "execute": 1
+        },
+        {
+          "name": "bool",
+          "output": false,
+          "result": false,
+          "execute": 1
+        },
+        {
+          "name": "empty",
+          "output": "",
+          "result": false,
+          "execute": 1
+        },
+        {
+          "name": "object",
+          "output": {
+            "ok": true
+          },
+          "result": true,
+          "execute": 1
+        }
+      ]
+    }
+  },
+  "H8": {
+    "conclusion": "支持",
+    "metrics": {
+      "typecheck": 0,
+      "states": [
+        "input-streaming",
+        "input-available",
+        "approval-requested",
+        "approval-responded",
+        "output-available",
+        "output-error",
+        "output-denied"
+      ]
+    }
+  }
+}

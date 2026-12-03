@@ -1,0 +1,2467 @@
+{
+  "browser": "159.0.8154.6",
+  "method": "Playwright Chromium headless shell + next start",
+  "typecheck": 0,
+  "declaredStates": [
+    "input-streaming",
+    "input-available",
+    "approval-requested",
+    "approval-responded",
+    "output-available",
+    "output-error",
+    "output-denied"
+  ],
+  "wireRun": {
+    "runId": "bd62db8d-888c-4ea3-9189-d500611fbf7f",
+    "server": [
+      {
+        "event": "request",
+        "bytes": 92,
+        "trigger": null,
+        "messages": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "Run fixture"
+              }
+            ]
+          }
+        ],
+        "requestId": "30ea4cb0-079f-4f00-8e01-88f054d79bdc",
+        "scenario": "auto"
+      },
+      {
+        "event": "converted",
+        "prompt": [
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Run fixture"
+              }
+            ]
+          }
+        ],
+        "requestId": "30ea4cb0-079f-4f00-8e01-88f054d79bdc",
+        "scenario": "auto"
+      },
+      {
+        "event": "prompt",
+        "prompt": [
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Run fixture"
+              }
+            ]
+          }
+        ],
+        "requestId": "30ea4cb0-079f-4f00-8e01-88f054d79bdc",
+        "scenario": "auto"
+      },
+      {
+        "event": "execute",
+        "name": "policyAllow",
+        "count": 1,
+        "requestId": "30ea4cb0-079f-4f00-8e01-88f054d79bdc",
+        "scenario": "auto"
+      },
+      {
+        "event": "prompt",
+        "prompt": [
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Run fixture"
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "content": [
+              {
+                "type": "tool-call",
+                "toolCallId": "call-policyAllow",
+                "toolName": "policyAllow",
+                "input": {
+                  "asset": "demo-asset"
+                }
+              },
+              {
+                "type": "tool-call",
+                "toolCallId": "call-policyDeny",
+                "toolName": "policyDeny",
+                "input": {
+                  "asset": "demo-asset"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "content": [
+              {
+                "type": "tool-result",
+                "toolCallId": "call-policyAllow",
+                "toolName": "policyAllow",
+                "output": {
+                  "type": "json",
+                  "value": {
+                    "ok": true
+                  }
+                }
+              },
+              {
+                "type": "tool-result",
+                "toolCallId": "call-policyDeny",
+                "toolName": "policyDeny",
+                "output": {
+                  "type": "execution-denied",
+                  "reason": "Deny policy"
+                }
+              }
+            ]
+          }
+        ],
+        "requestId": "30ea4cb0-079f-4f00-8e01-88f054d79bdc",
+        "scenario": "auto"
+      },
+      {
+        "event": "end",
+        "counts": {
+          "policyAllow": 1,
+          "policyDeny": 0
+        },
+        "requestId": "30ea4cb0-079f-4f00-8e01-88f054d79bdc",
+        "scenario": "auto"
+      }
+    ]
+  },
+  "cases": {
+    "auto": {
+      "runId": "8cca30f7-e573-495e-adbb-91e1359e23fd",
+      "commits": [
+        {
+          "status": "ready",
+          "tools": []
+        },
+        {
+          "status": "submitted",
+          "tools": []
+        },
+        {
+          "status": "streaming",
+          "tools": [
+            {
+              "name": "policyAllow",
+              "state": "input-available",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "streaming",
+          "tools": [
+            {
+              "name": "policyAllow",
+              "state": "approval-responded",
+              "automatic": true,
+              "approved": true,
+              "reason": "Allow policy",
+              "signature": true
+            },
+            {
+              "name": "policyDeny",
+              "state": "input-available",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "policyAllow",
+              "state": "output-available",
+              "automatic": true,
+              "approved": true,
+              "reason": "Allow policy",
+              "signature": true,
+              "output": {
+                "ok": true
+              }
+            },
+            {
+              "name": "policyDeny",
+              "state": "output-denied",
+              "automatic": true,
+              "approved": false,
+              "reason": "Deny policy",
+              "signature": false
+            }
+          ]
+        }
+      ],
+      "server": [
+        {
+          "event": "request",
+          "bytes": 152,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "9cf5f11a-cb99-46bb-a721-856de7c73d3b",
+          "scenario": "auto"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "9cf5f11a-cb99-46bb-a721-856de7c73d3b",
+          "scenario": "auto"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "9cf5f11a-cb99-46bb-a721-856de7c73d3b",
+          "scenario": "auto"
+        },
+        {
+          "event": "execute",
+          "name": "policyAllow",
+          "count": 1,
+          "requestId": "9cf5f11a-cb99-46bb-a721-856de7c73d3b",
+          "scenario": "auto"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-policyAllow",
+                  "toolName": "policyAllow",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-policyDeny",
+                  "toolName": "policyDeny",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": [
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-policyAllow",
+                  "toolName": "policyAllow",
+                  "output": {
+                    "type": "json",
+                    "value": {
+                      "ok": true
+                    }
+                  }
+                },
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-policyDeny",
+                  "toolName": "policyDeny",
+                  "output": {
+                    "type": "execution-denied",
+                    "reason": "Deny policy"
+                  }
+                }
+              ]
+            }
+          ],
+          "requestId": "9cf5f11a-cb99-46bb-a721-856de7c73d3b",
+          "scenario": "auto"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "policyAllow": 1,
+            "policyDeny": 0
+          },
+          "requestId": "9cf5f11a-cb99-46bb-a721-856de7c73d3b",
+          "scenario": "auto"
+        }
+      ],
+      "checkpoints": {
+        "first": 4
+      },
+      "dom": {}
+    },
+    "auto50": {
+      "runId": "bb1ef553-e10f-418f-88e2-64dbe40e0c77",
+      "commits": [
+        {
+          "status": "ready",
+          "tools": []
+        },
+        {
+          "status": "submitted",
+          "tools": []
+        },
+        {
+          "status": "streaming",
+          "tools": []
+        },
+        {
+          "status": "streaming",
+          "tools": [
+            {
+              "name": "policyAllow",
+              "state": "input-available",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "streaming",
+          "tools": [
+            {
+              "name": "policyAllow",
+              "state": "approval-requested",
+              "automatic": true,
+              "signature": true
+            }
+          ]
+        },
+        {
+          "status": "streaming",
+          "tools": [
+            {
+              "name": "policyAllow",
+              "state": "approval-responded",
+              "automatic": true,
+              "approved": true,
+              "reason": "Allow policy",
+              "signature": true
+            },
+            {
+              "name": "policyDeny",
+              "state": "input-available",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "streaming",
+          "tools": [
+            {
+              "name": "policyAllow",
+              "state": "approval-responded",
+              "automatic": true,
+              "approved": true,
+              "reason": "Allow policy",
+              "signature": true
+            },
+            {
+              "name": "policyDeny",
+              "state": "approval-requested",
+              "automatic": true,
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "policyAllow",
+              "state": "output-available",
+              "automatic": true,
+              "approved": true,
+              "reason": "Allow policy",
+              "signature": true,
+              "output": {
+                "ok": true
+              }
+            },
+            {
+              "name": "policyDeny",
+              "state": "output-denied",
+              "automatic": true,
+              "approved": false,
+              "reason": "Deny policy",
+              "signature": false
+            }
+          ]
+        }
+      ],
+      "server": [
+        {
+          "event": "request",
+          "bytes": 152,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "fb6d6589-c273-41d9-8ba2-a4334e9a4cf3",
+          "scenario": "auto"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "fb6d6589-c273-41d9-8ba2-a4334e9a4cf3",
+          "scenario": "auto"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "fb6d6589-c273-41d9-8ba2-a4334e9a4cf3",
+          "scenario": "auto"
+        },
+        {
+          "event": "execute",
+          "name": "policyAllow",
+          "count": 1,
+          "requestId": "fb6d6589-c273-41d9-8ba2-a4334e9a4cf3",
+          "scenario": "auto"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-policyAllow",
+                  "toolName": "policyAllow",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-policyDeny",
+                  "toolName": "policyDeny",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": [
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-policyAllow",
+                  "toolName": "policyAllow",
+                  "output": {
+                    "type": "json",
+                    "value": {
+                      "ok": true
+                    }
+                  }
+                },
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-policyDeny",
+                  "toolName": "policyDeny",
+                  "output": {
+                    "type": "execution-denied",
+                    "reason": "Deny policy"
+                  }
+                }
+              ]
+            }
+          ],
+          "requestId": "fb6d6589-c273-41d9-8ba2-a4334e9a4cf3",
+          "scenario": "auto"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "policyAllow": 1,
+            "policyDeny": 0
+          },
+          "requestId": "fb6d6589-c273-41d9-8ba2-a4334e9a4cf3",
+          "scenario": "auto"
+        }
+      ],
+      "checkpoints": {
+        "first": 7
+      },
+      "dom": {}
+    },
+    "race": {
+      "runId": "f821ebda-2c8a-47e7-a9cf-87dd3472389d",
+      "commits": [
+        {
+          "status": "ready",
+          "tools": []
+        },
+        {
+          "status": "submitted",
+          "tools": []
+        },
+        {
+          "status": "streaming",
+          "tools": [
+            {
+              "name": "raceTool",
+              "state": "approval-requested",
+              "automatic": true,
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "streaming",
+          "tools": [
+            {
+              "name": "raceTool",
+              "state": "approval-responded",
+              "automatic": true,
+              "approved": false,
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "raceTool",
+              "state": "output-available",
+              "automatic": true,
+              "approved": true,
+              "reason": "Server policy",
+              "signature": false,
+              "output": {
+                "ok": true
+              }
+            }
+          ]
+        }
+      ],
+      "server": [
+        {
+          "event": "request",
+          "bytes": 152,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "e5e1d400-29e0-46b9-9678-851b62cb1d1c",
+          "scenario": "race"
+        },
+        {
+          "event": "fixture",
+          "model": false,
+          "requestId": "e5e1d400-29e0-46b9-9678-851b62cb1d1c",
+          "scenario": "race"
+        },
+        {
+          "event": "end",
+          "counts": {},
+          "requestId": "e5e1d400-29e0-46b9-9678-851b62cb1d1c",
+          "scenario": "race"
+        }
+      ],
+      "checkpoints": {
+        "first": 4
+      },
+      "dom": {
+        "raceReject": true
+      }
+    },
+    "stale": {
+      "runId": "bade32ee-dcf7-4733-badf-fa61a4cdc67a",
+      "commits": [
+        {
+          "status": "ready",
+          "tools": []
+        },
+        {
+          "status": "submitted",
+          "tools": []
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-requested",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-requested",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "submitted",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-requested",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-requested",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "submitted",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "error",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            }
+          ],
+          "error": "AI_MissingToolResultsError"
+        }
+      ],
+      "server": [
+        {
+          "event": "request",
+          "bytes": 152,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "230fd2ea-c474-407b-a176-0fbc6684044e",
+          "scenario": "stale"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "230fd2ea-c474-407b-a176-0fbc6684044e",
+          "scenario": "stale"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "230fd2ea-c474-407b-a176-0fbc6684044e",
+          "scenario": "stale"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "deleteAsset": 0
+          },
+          "requestId": "230fd2ea-c474-407b-a176-0fbc6684044e",
+          "scenario": "stale"
+        },
+        {
+          "event": "request",
+          "bytes": 519,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "parts": [
+                {
+                  "type": "step-start"
+                },
+                {
+                  "type": "tool-deleteAsset",
+                  "state": "approval-requested",
+                  "id": "call-deleteAsset"
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Second user turn, skip the pending approval"
+                }
+              ]
+            }
+          ],
+          "requestId": "c3690efc-7197-4ee9-b4ec-e42a5f313bb4",
+          "scenario": "stale"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Second user turn, skip the pending approval"
+                }
+              ]
+            }
+          ],
+          "requestId": "c3690efc-7197-4ee9-b4ec-e42a5f313bb4",
+          "scenario": "stale"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Second user turn, skip the pending approval"
+                }
+              ]
+            }
+          ],
+          "requestId": "c3690efc-7197-4ee9-b4ec-e42a5f313bb4",
+          "scenario": "stale"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "deleteAsset": 0
+          },
+          "requestId": "c3690efc-7197-4ee9-b4ec-e42a5f313bb4",
+          "scenario": "stale"
+        },
+        {
+          "event": "request",
+          "bytes": 785,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "parts": [
+                {
+                  "type": "step-start"
+                },
+                {
+                  "type": "tool-deleteAsset",
+                  "state": "approval-responded",
+                  "id": "call-deleteAsset",
+                  "approved": true
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Second user turn, skip the pending approval"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "parts": [
+                {
+                  "type": "step-start"
+                },
+                {
+                  "type": "text",
+                  "text": "Fixture complete."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Third user turn, after the old approval"
+                }
+              ]
+            }
+          ],
+          "requestId": "5658987b-072d-4a75-9c83-01c8444017e5",
+          "scenario": "stale"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-deleteAsset",
+                  "toolName": "deleteAsset",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-approval-request",
+                  "approvalId": "aitxt-2iBikiykP5813rZX2sTPlcBk",
+                  "toolCallId": "call-deleteAsset"
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": [
+                {
+                  "type": "tool-approval-response",
+                  "approvalId": "aitxt-2iBikiykP5813rZX2sTPlcBk",
+                  "approved": true
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Second user turn, skip the pending approval"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Fixture complete."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Third user turn, after the old approval"
+                }
+              ]
+            }
+          ],
+          "requestId": "5658987b-072d-4a75-9c83-01c8444017e5",
+          "scenario": "stale"
+        },
+        {
+          "event": "error",
+          "name": "AI_MissingToolResultsError",
+          "message": "AI_MissingToolResultsError: Tool result is missing for tool call call-deleteAsset.",
+          "requestId": "5658987b-072d-4a75-9c83-01c8444017e5",
+          "scenario": "stale"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "deleteAsset": 0
+          },
+          "requestId": "5658987b-072d-4a75-9c83-01c8444017e5",
+          "scenario": "stale"
+        }
+      ],
+      "checkpoints": {
+        "first": 2,
+        "second": 5,
+        "oldApproval": 6,
+        "postsAfterOldApproval": 2
+      },
+      "dom": {
+        "staleApprove": true
+      }
+    },
+    "manual": {
+      "runId": "343c9b46-afb7-4d9c-8cc8-985a5fa97154",
+      "commits": [
+        {
+          "status": "ready",
+          "tools": []
+        },
+        {
+          "status": "submitted",
+          "tools": []
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-requested",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            }
+          ]
+        }
+      ],
+      "server": [
+        {
+          "event": "request",
+          "bytes": 152,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "c90fc683-4114-4857-90a7-e62fcc577524",
+          "scenario": "manual"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "c90fc683-4114-4857-90a7-e62fcc577524",
+          "scenario": "manual"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "c90fc683-4114-4857-90a7-e62fcc577524",
+          "scenario": "manual"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "deleteAsset": 0
+          },
+          "requestId": "c90fc683-4114-4857-90a7-e62fcc577524",
+          "scenario": "manual"
+        }
+      ],
+      "checkpoints": {
+        "first": 2,
+        "postsAfterFirstApproval": 1,
+        "firstApproval": 3
+      },
+      "dom": {}
+    },
+    "resume": {
+      "runId": "6b3d805c-a89e-4b48-93ae-7281a391f478",
+      "commits": [
+        {
+          "status": "ready",
+          "tools": []
+        },
+        {
+          "status": "submitted",
+          "tools": []
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-requested",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "submitted",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "output-available",
+              "approved": true,
+              "signature": false,
+              "output": {
+                "deleted": true
+              }
+            }
+          ]
+        }
+      ],
+      "server": [
+        {
+          "event": "request",
+          "bytes": 152,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "9981ce52-7674-468a-a8bd-d04c61e53f4a",
+          "scenario": "resume"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "9981ce52-7674-468a-a8bd-d04c61e53f4a",
+          "scenario": "resume"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "9981ce52-7674-468a-a8bd-d04c61e53f4a",
+          "scenario": "resume"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "deleteAsset": 0
+          },
+          "requestId": "9981ce52-7674-468a-a8bd-d04c61e53f4a",
+          "scenario": "resume"
+        },
+        {
+          "event": "request",
+          "bytes": 447,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "parts": [
+                {
+                  "type": "step-start"
+                },
+                {
+                  "type": "tool-deleteAsset",
+                  "state": "approval-responded",
+                  "id": "call-deleteAsset",
+                  "approved": true
+                }
+              ]
+            }
+          ],
+          "requestId": "fa93c0ed-0e73-467e-9650-38dd7636c21e",
+          "scenario": "resume"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-deleteAsset",
+                  "toolName": "deleteAsset",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-approval-request",
+                  "approvalId": "aitxt-E0C0CAhy5IirbTCN9RXrmON7",
+                  "toolCallId": "call-deleteAsset"
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": [
+                {
+                  "type": "tool-approval-response",
+                  "approvalId": "aitxt-E0C0CAhy5IirbTCN9RXrmON7",
+                  "approved": true
+                }
+              ]
+            }
+          ],
+          "requestId": "fa93c0ed-0e73-467e-9650-38dd7636c21e",
+          "scenario": "resume"
+        },
+        {
+          "event": "execute",
+          "name": "deleteAsset",
+          "count": 1,
+          "requestId": "fa93c0ed-0e73-467e-9650-38dd7636c21e",
+          "scenario": "resume"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-deleteAsset",
+                  "toolName": "deleteAsset",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": [
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-deleteAsset",
+                  "toolName": "deleteAsset",
+                  "output": {
+                    "type": "json",
+                    "value": {
+                      "deleted": true
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "requestId": "fa93c0ed-0e73-467e-9650-38dd7636c21e",
+          "scenario": "resume"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "deleteAsset": 1
+          },
+          "requestId": "fa93c0ed-0e73-467e-9650-38dd7636c21e",
+          "scenario": "resume"
+        }
+      ],
+      "checkpoints": {
+        "first": 2
+      },
+      "dom": {}
+    },
+    "mixed": {
+      "runId": "6f1609a2-f16e-41c1-acb2-e7225a15c9b3",
+      "commits": [
+        {
+          "status": "ready",
+          "tools": []
+        },
+        {
+          "status": "submitted",
+          "tools": []
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "lookup",
+              "state": "output-available",
+              "signature": false,
+              "output": {
+                "found": true
+              }
+            },
+            {
+              "name": "deleteAsset",
+              "state": "approval-requested",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "lookup",
+              "state": "output-available",
+              "signature": false,
+              "output": {
+                "found": true
+              }
+            },
+            {
+              "name": "deleteAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "submitted",
+          "tools": [
+            {
+              "name": "lookup",
+              "state": "output-available",
+              "signature": false,
+              "output": {
+                "found": true
+              }
+            },
+            {
+              "name": "deleteAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "lookup",
+              "state": "output-available",
+              "signature": false,
+              "output": {
+                "found": true
+              }
+            },
+            {
+              "name": "deleteAsset",
+              "state": "output-available",
+              "approved": true,
+              "signature": false,
+              "output": {
+                "deleted": true
+              }
+            }
+          ]
+        }
+      ],
+      "server": [
+        {
+          "event": "request",
+          "bytes": 152,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "9f7192e1-5298-4441-9f82-925dfcd49ad1",
+          "scenario": "mixed"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "9f7192e1-5298-4441-9f82-925dfcd49ad1",
+          "scenario": "mixed"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "9f7192e1-5298-4441-9f82-925dfcd49ad1",
+          "scenario": "mixed"
+        },
+        {
+          "event": "execute",
+          "name": "lookup",
+          "count": 1,
+          "requestId": "9f7192e1-5298-4441-9f82-925dfcd49ad1",
+          "scenario": "mixed"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "lookup": 1,
+            "deleteAsset": 0
+          },
+          "requestId": "9f7192e1-5298-4441-9f82-925dfcd49ad1",
+          "scenario": "mixed"
+        },
+        {
+          "event": "request",
+          "bytes": 579,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "parts": [
+                {
+                  "type": "step-start"
+                },
+                {
+                  "type": "tool-lookup",
+                  "state": "output-available",
+                  "id": "call-lookup"
+                },
+                {
+                  "type": "tool-deleteAsset",
+                  "state": "approval-responded",
+                  "id": "call-deleteAsset",
+                  "approved": true
+                }
+              ]
+            }
+          ],
+          "requestId": "f90ab117-0294-4ad7-b789-4c19355d17bb",
+          "scenario": "mixed"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-lookup",
+                  "toolName": "lookup",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-deleteAsset",
+                  "toolName": "deleteAsset",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-approval-request",
+                  "approvalId": "aitxt-snxJ9OQlPutLDZkR6NlLdcKz",
+                  "toolCallId": "call-deleteAsset"
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": [
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-lookup",
+                  "toolName": "lookup",
+                  "output": {
+                    "type": "json",
+                    "value": {
+                      "found": true
+                    }
+                  }
+                },
+                {
+                  "type": "tool-approval-response",
+                  "approvalId": "aitxt-snxJ9OQlPutLDZkR6NlLdcKz",
+                  "approved": true
+                }
+              ]
+            }
+          ],
+          "requestId": "f90ab117-0294-4ad7-b789-4c19355d17bb",
+          "scenario": "mixed"
+        },
+        {
+          "event": "execute",
+          "name": "deleteAsset",
+          "count": 1,
+          "requestId": "f90ab117-0294-4ad7-b789-4c19355d17bb",
+          "scenario": "mixed"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-lookup",
+                  "toolName": "lookup",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-deleteAsset",
+                  "toolName": "deleteAsset",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": [
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-lookup",
+                  "toolName": "lookup",
+                  "output": {
+                    "type": "json",
+                    "value": {
+                      "found": true
+                    }
+                  }
+                },
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-deleteAsset",
+                  "toolName": "deleteAsset",
+                  "output": {
+                    "type": "json",
+                    "value": {
+                      "deleted": true
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "requestId": "f90ab117-0294-4ad7-b789-4c19355d17bb",
+          "scenario": "mixed"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "lookup": 0,
+            "deleteAsset": 1
+          },
+          "requestId": "f90ab117-0294-4ad7-b789-4c19355d17bb",
+          "scenario": "mixed"
+        }
+      ],
+      "checkpoints": {
+        "first": 2
+      },
+      "dom": {}
+    },
+    "batch": {
+      "runId": "13501de8-a5a5-4253-9cea-491b3f526876",
+      "commits": [
+        {
+          "status": "ready",
+          "tools": []
+        },
+        {
+          "status": "submitted",
+          "tools": []
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-requested",
+              "signature": false
+            },
+            {
+              "name": "archiveAsset",
+              "state": "approval-requested",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            },
+            {
+              "name": "archiveAsset",
+              "state": "approval-requested",
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            },
+            {
+              "name": "archiveAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "submitted",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            },
+            {
+              "name": "archiveAsset",
+              "state": "approval-responded",
+              "approved": true,
+              "signature": false
+            }
+          ]
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "deleteAsset",
+              "state": "output-available",
+              "approved": true,
+              "signature": false,
+              "output": {
+                "deleted": true
+              }
+            },
+            {
+              "name": "archiveAsset",
+              "state": "output-available",
+              "approved": true,
+              "signature": false,
+              "output": {
+                "archived": true
+              }
+            }
+          ]
+        }
+      ],
+      "server": [
+        {
+          "event": "request",
+          "bytes": 152,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "5a54ace0-d6ce-4208-bca5-2e1ce2a74d00",
+          "scenario": "batch"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "5a54ace0-d6ce-4208-bca5-2e1ce2a74d00",
+          "scenario": "batch"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "5a54ace0-d6ce-4208-bca5-2e1ce2a74d00",
+          "scenario": "batch"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "deleteAsset": 0,
+            "archiveAsset": 0
+          },
+          "requestId": "5a54ace0-d6ce-4208-bca5-2e1ce2a74d00",
+          "scenario": "batch"
+        },
+        {
+          "event": "request",
+          "bytes": 636,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "parts": [
+                {
+                  "type": "step-start"
+                },
+                {
+                  "type": "tool-deleteAsset",
+                  "state": "approval-responded",
+                  "id": "call-deleteAsset",
+                  "approved": true
+                },
+                {
+                  "type": "tool-archiveAsset",
+                  "state": "approval-responded",
+                  "id": "call-archiveAsset",
+                  "approved": true
+                }
+              ]
+            }
+          ],
+          "requestId": "4a0c47e2-9357-407a-b5cf-a213920553c5",
+          "scenario": "batch"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-deleteAsset",
+                  "toolName": "deleteAsset",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-approval-request",
+                  "approvalId": "aitxt-RWiU7Kg4g88S6OMWlPq0XNh6",
+                  "toolCallId": "call-deleteAsset"
+                },
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-archiveAsset",
+                  "toolName": "archiveAsset",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-approval-request",
+                  "approvalId": "aitxt-l3iwcXA76xecBC8UuOPYG0or",
+                  "toolCallId": "call-archiveAsset"
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": [
+                {
+                  "type": "tool-approval-response",
+                  "approvalId": "aitxt-RWiU7Kg4g88S6OMWlPq0XNh6",
+                  "approved": true
+                },
+                {
+                  "type": "tool-approval-response",
+                  "approvalId": "aitxt-l3iwcXA76xecBC8UuOPYG0or",
+                  "approved": true
+                }
+              ]
+            }
+          ],
+          "requestId": "4a0c47e2-9357-407a-b5cf-a213920553c5",
+          "scenario": "batch"
+        },
+        {
+          "event": "execute",
+          "name": "deleteAsset",
+          "count": 1,
+          "requestId": "4a0c47e2-9357-407a-b5cf-a213920553c5",
+          "scenario": "batch"
+        },
+        {
+          "event": "execute",
+          "name": "archiveAsset",
+          "count": 1,
+          "requestId": "4a0c47e2-9357-407a-b5cf-a213920553c5",
+          "scenario": "batch"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-deleteAsset",
+                  "toolName": "deleteAsset",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-archiveAsset",
+                  "toolName": "archiveAsset",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": [
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-deleteAsset",
+                  "toolName": "deleteAsset",
+                  "output": {
+                    "type": "json",
+                    "value": {
+                      "deleted": true
+                    }
+                  }
+                },
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-archiveAsset",
+                  "toolName": "archiveAsset",
+                  "output": {
+                    "type": "json",
+                    "value": {
+                      "archived": true
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "requestId": "4a0c47e2-9357-407a-b5cf-a213920553c5",
+          "scenario": "batch"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "deleteAsset": 1,
+            "archiveAsset": 1
+          },
+          "requestId": "4a0c47e2-9357-407a-b5cf-a213920553c5",
+          "scenario": "batch"
+        }
+      ],
+      "checkpoints": {
+        "first": 2,
+        "postsAfterFirstApproval": 1,
+        "firstApproval": 3
+      },
+      "dom": {}
+    },
+    "outputs": {
+      "runId": "21902f36-c1dd-434f-81b6-4e922c12222d",
+      "commits": [
+        {
+          "status": "ready",
+          "tools": []
+        },
+        {
+          "status": "submitted",
+          "tools": []
+        },
+        {
+          "status": "ready",
+          "tools": [
+            {
+              "name": "zero",
+              "state": "output-available",
+              "signature": false,
+              "output": 0
+            },
+            {
+              "name": "bool",
+              "state": "output-available",
+              "signature": false,
+              "output": false
+            },
+            {
+              "name": "empty",
+              "state": "output-available",
+              "signature": false,
+              "output": ""
+            },
+            {
+              "name": "object",
+              "state": "output-available",
+              "signature": false,
+              "output": {
+                "ok": true
+              }
+            }
+          ]
+        }
+      ],
+      "server": [
+        {
+          "event": "request",
+          "bytes": 152,
+          "trigger": "submit-message",
+          "messages": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "244b3099-67f1-4581-8dee-a78caea2f6f2",
+          "scenario": "outputs"
+        },
+        {
+          "event": "converted",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "244b3099-67f1-4581-8dee-a78caea2f6f2",
+          "scenario": "outputs"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            }
+          ],
+          "requestId": "244b3099-67f1-4581-8dee-a78caea2f6f2",
+          "scenario": "outputs"
+        },
+        {
+          "event": "execute",
+          "name": "zero",
+          "count": 1,
+          "requestId": "244b3099-67f1-4581-8dee-a78caea2f6f2",
+          "scenario": "outputs"
+        },
+        {
+          "event": "execute",
+          "name": "bool",
+          "count": 1,
+          "requestId": "244b3099-67f1-4581-8dee-a78caea2f6f2",
+          "scenario": "outputs"
+        },
+        {
+          "event": "execute",
+          "name": "empty",
+          "count": 1,
+          "requestId": "244b3099-67f1-4581-8dee-a78caea2f6f2",
+          "scenario": "outputs"
+        },
+        {
+          "event": "execute",
+          "name": "object",
+          "count": 1,
+          "requestId": "244b3099-67f1-4581-8dee-a78caea2f6f2",
+          "scenario": "outputs"
+        },
+        {
+          "event": "prompt",
+          "prompt": [
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Run fixture"
+                }
+              ]
+            },
+            {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-zero",
+                  "toolName": "zero",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-bool",
+                  "toolName": "bool",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-empty",
+                  "toolName": "empty",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                },
+                {
+                  "type": "tool-call",
+                  "toolCallId": "call-object",
+                  "toolName": "object",
+                  "input": {
+                    "asset": "demo-asset"
+                  }
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": [
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-zero",
+                  "toolName": "zero",
+                  "output": {
+                    "type": "json",
+                    "value": 0
+                  }
+                },
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-bool",
+                  "toolName": "bool",
+                  "output": {
+                    "type": "json",
+                    "value": false
+                  }
+                },
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-empty",
+                  "toolName": "empty",
+                  "output": {
+                    "type": "text",
+                    "value": ""
+                  }
+                },
+                {
+                  "type": "tool-result",
+                  "toolCallId": "call-object",
+                  "toolName": "object",
+                  "output": {
+                    "type": "json",
+                    "value": {
+                      "ok": true
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "requestId": "244b3099-67f1-4581-8dee-a78caea2f6f2",
+          "scenario": "outputs"
+        },
+        {
+          "event": "end",
+          "counts": {
+            "zero": 1,
+            "bool": 1,
+            "empty": 1,
+            "object": 1
+          },
+          "requestId": "244b3099-67f1-4581-8dee-a78caea2f6f2",
+          "scenario": "outputs"
+        }
+      ],
+      "checkpoints": {
+        "first": 2
+      },
+      "dom": {
+        "zero": false,
+        "bool": false,
+        "empty": false,
+        "object": true
+      }
+    }
+  },
+  "wire": [
+    {
+      "type": "start"
+    },
+    {
+      "type": "start-step"
+    },
+    {
+      "type": "tool-input-available",
+      "toolCallId": "call-policyAllow",
+      "toolName": "policyAllow",
+      "input": {
+        "asset": "demo-asset"
+      }
+    },
+    {
+      "type": "tool-approval-request",
+      "approvalId": "aitxt-9YP090Zmox9cXW6Yzg5QqwAE",
+      "toolCallId": "call-policyAllow",
+      "isAutomatic": true,
+      "signature": "rcao2yxnzOuxqL8ASbvGG8k17XLR5qLuJyGYe_-3tto"
+    },
+    {
+      "type": "tool-approval-response",
+      "approvalId": "aitxt-9YP090Zmox9cXW6Yzg5QqwAE",
+      "approved": true,
+      "reason": "Allow policy"
+    },
+    {
+      "type": "tool-input-available",
+      "toolCallId": "call-policyDeny",
+      "toolName": "policyDeny",
+      "input": {
+        "asset": "demo-asset"
+      }
+    },
+    {
+      "type": "tool-approval-request",
+      "approvalId": "aitxt-oz9H5p7g7T5zi9yCKvLZ3bVh",
+      "toolCallId": "call-policyDeny",
+      "isAutomatic": true
+    },
+    {
+      "type": "tool-approval-response",
+      "approvalId": "aitxt-oz9H5p7g7T5zi9yCKvLZ3bVh",
+      "approved": false,
+      "reason": "Deny policy"
+    },
+    {
+      "type": "tool-output-denied",
+      "toolCallId": "call-policyDeny"
+    },
+    {
+      "type": "tool-output-available",
+      "toolCallId": "call-policyAllow",
+      "output": {
+        "ok": true
+      }
+    },
+    {
+      "type": "finish-step"
+    },
+    {
+      "type": "start-step"
+    },
+    {
+      "type": "text-start",
+      "id": "answer"
+    },
+    {
+      "type": "text-delta",
+      "id": "answer",
+      "delta": "Fixture complete."
+    },
+    {
+      "type": "text-end",
+      "id": "answer"
+    },
+    {
+      "type": "finish-step"
+    },
+    {
+      "type": "finish",
+      "finishReason": "stop"
+    }
+  ]
+}

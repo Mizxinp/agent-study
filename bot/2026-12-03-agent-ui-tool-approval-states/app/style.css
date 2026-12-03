@@ -1,0 +1,11 @@
+body { margin: 0; background: #f3f6fa; color: #1b2636; font: 16px system-ui, sans-serif; }
+main { max-width: 44rem; margin: auto; padding: 2rem 1rem; }
+nav { display: flex; gap: .75rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+a { color: #1852a0; }
+article, details { padding: .75rem 1rem; margin: .75rem 0; background: white; border: 1px solid #d4dbe5; border-radius: .5rem; }
+summary { cursor: pointer; }
+summary div { display: inline; }
+summary [data-variant] { margin-left: .75rem; color: #1852a0; }
+button, input { font: inherit; padding: .45rem .75rem; margin: .25rem; }
+pre { padding: .5rem; background: #f3f6fa; overflow: auto; }
+h4 { margin-bottom: .3rem; }
