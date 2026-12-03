@@ -1,0 +1,13 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; background: #f4f6f8; color: #172337; }
+main { max-width: 54rem; margin: 3rem auto; padding: 0 1rem; }
+nav, form { display: flex; flex-wrap: wrap; gap: .55rem; margin: 1.2rem 0; }
+nav a, button, input { border: 1px solid #a9b6c7; border-radius: .4rem; padding: .4rem .6rem; background: white; color: inherit; }
+nav a[aria-current] { background: #203b59; color: white; }
+button { cursor: pointer; }
+output { align-self: center; padding: 0 .4rem; }
+article { background: white; border: 1px solid #d6dfe9; padding: .8rem 1rem; border-radius: .6rem; margin: .8rem 0; }
+h2 { margin: 0 0 .7rem; font-size: 1rem; }
+article button p { margin: 0; }
+pre { white-space: pre-wrap; }
+.data { margin: .3rem 0; }
+.data code { color: #29456a; }

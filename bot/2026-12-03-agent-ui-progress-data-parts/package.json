@@ -1,0 +1,30 @@
+{
+  "name": "agent-ui-progress-data-parts",
+  "private": true,
+  "packageManager": "pnpm@10.34.6",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build": "next build",
+    "analyze": "tsx scripts/analyze.ts",
+    "e2e": "tsx tests/browser.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/react": "4.0.193",
+    "ai": "7.0.188",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@ai-sdk/provider": "4.0.40",
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "5.1.0",
+    "playwright": "1.65.2"
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "H1": {
+    "conclusion": "支持",
+    "metrics": {
+      "progressCount": 1,
+      "sequence": [
+        {
+          "step": 1,
+          "total": 3,
+          "label": "检索"
+        },
+        {
+          "step": 2
+        },
+        {
+          "step": 3,
+          "label": "完成"
+        }
+      ],
+      "replaced": true,
+      "logs": 3,
+      "sameIdTypes": [
+        "data-progress",
+        "data-other"
+      ],
+      "final": {
+        "step": 3,
+        "label": "完成"
+      },
+      "comparedPositions": 4,
+      "progressIndex": 0,
+      "textIndex": 1
+    }
+  },
+  "H2": {
+    "conclusion": "支持",
+    "metrics": {
+      "callbacks": 5,
+      "committed": 0,
+      "persisted": 0,
+      "afterReload": 0,
+      "visibleAfterReload": 0,
+      "restoredAssistant": true
+    }
+  },
+  "H3": {
+    "conclusion": "记录",
+    "metrics": {
+      "unthrottled": {
+        "callbacks": 50,
+        "commitsWithProgress": 50,
+        "finalStep": 50,
+        "lastCallbackStep": 50
+      },
+      "throttled": {
+        "callbacks": 50,
+        "commitsWithProgress": 7,
+        "finalStep": 50,
+        "lastCallbackStep": 50
+      }
+    }
+  },
+  "H4": {
+    "conclusion": "支持",
+    "metrics": [
+      {
+        "scenario": "invalid-progress",
+        "status": "error",
+        "errors": 1,
+        "name": "AI_TypeValidationError",
+        "message": "Type validation failed for message.parts[0].data (data-progress, id: \"p1\"): Value: {\"step\":\"invalid\"}.\nError message: [\n  {\n    \"expected\": \"number\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"step\"\n    ],\n    \"message\": \"Invalid input: expected number, received string\"\n  }\n]",
+        "field": "message.parts[0].data",
+        "alreadyDisplayed": [
+          {
+            "type": "data-progress",
+            "id": "p1",
+            "data": {
+              "step": 1
+            }
+          },
+          {
+            "type": "text",
+            "state": "streaming",
+            "text": "校验前的文本"
+          }
+        ],
+        "prefixVisible": true,
+        "suffixVisible": false
+      },
+      {
+        "scenario": "invalid-notice",
+        "status": "error",
+        "errors": 1,
+        "name": "AI_TypeValidationError",
+        "message": "Type validation failed for message.parts[2].data (data-notice): Value: {\"text\":42}.\nError message: [\n  {\n    \"expected\": \"string\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"text\"\n    ],\n    \"message\": \"Invalid input: expected string, received number\"\n  }\n]",
+        "field": "message.parts[2].data",
+        "alreadyDisplayed": [
+          {
+            "type": "data-progress",
+            "id": "p1",
+            "data": {
+              "step": 1
+            }
+          },
+          {
+            "type": "text",
+            "state": "streaming",
+            "text": "校验前的文本"
+          }
+        ],
+        "prefixVisible": true,
+        "suffixVisible": false
+      }
+    ]
+  },
+  "H5": {
+    "conclusion": "支持",
+    "metrics": {
+      "lateThrew": false,
+      "lateAfterEnd": true,
+      "lateInWire": 0,
+      "lateCallbacks": 0,
+      "lateInBrowser": 0,
+      "latePersisted": 0,
+      "weatherFinishIndex": 7,
+      "weatherUpdateIndex": 8,
+      "weatherOffset": 1,
+      "weatherInBrowser": [
+        {
+          "status": "sunny"
+        }
+      ],
+      "weatherPersisted": [
+        {
+          "status": "sunny"
+        }
+      ]
+    }
+  },
+  "H6": {
+    "conclusion": "支持",
+    "metrics": {
+      "defaultMarkers": 0,
+      "convertedMarkers": 2,
+      "defaults": [
+        [
+          {
+            "type": "text",
+            "text": "Mock 正文"
+          }
+        ]
+      ],
+      "converted": [
+        [
+          {
+            "type": "text",
+            "text": "[进度] {\"step\":2}"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "[进度] {\"step\":2}"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Mock 正文"
+          }
+        ]
+      ]
+    }
+  },
+  "H7": {
+    "conclusion": "记录",
+    "metrics": {
+      "posts": 3,
+      "continuationPosts": 1,
+      "continued": true,
+      "firstPhase": [
+        {
+          "phase": "调用前"
+        }
+      ],
+      "afterAuto": [
+        {
+          "id": "XnwjytDMwB1NzYkz",
+          "progress": [
+            {
+              "phase": "续发后"
+            }
+          ]
+        }
+      ],
+      "afterNewUser": [
+        {
+          "id": "XnwjytDMwB1NzYkz",
+          "progress": [
+            {
+              "phase": "续发后"
+            }
+          ]
+        },
+        {
+          "id": "V29Osx78BVkkgMCy",
+          "progress": [
+            {
+              "phase": "新一轮"
+            }
+          ]
+        }
+      ],
+      "matchesExpected": true
+    }
+  },
+  "H8": {
+    "conclusion": "不支持",
+    "metrics": {
+      "windows": [
+        {
+          "startMs": 0,
+          "endMs": 1507,
+          "durationMs": 1507
+        },
+        {
+          "startMs": 2012,
+          "endMs": 2818,
+          "durationMs": 805
+        }
+      ],
+      "toolMs": 501,
+      "openTransitions": [
+        {
+          "ms": 15,
+          "isOpen": true,
+          "trigger": "Thinking..."
+        },
+        {
+          "ms": 3916,
+          "isOpen": false,
+          "trigger": "Thought for 1 seconds"
+        }
+      ],
+      "firstCloseDelayMs": null,
+      "reopened": false,
+      "finalCloseDelayMs": 1098,
+      "finalOpen": false,
+      "finalTrigger": "Thought for 1 seconds",
+      "duration": 1,
+      "reloadTrigger": "Thought for a few seconds",
+      "sampleCount": 43,
+      "mismatch": [
+        {
+          "part": 1,
+          "state": "done",
+          "isStreaming": true,
+          "fromMs": 2012,
+          "toMs": 2818
+        }
+      ],
+      "firstGapMs": 505,
+      "triggerTransitions": [
+        {
+          "ms": 15,
+          "trigger": "Thinking..."
+        },
+        {
+          "ms": 1515,
+          "trigger": "Thought for 2 seconds"
+        },
+        {
+          "ms": 2015,
+          "trigger": "Thinking..."
+        },
+        {
+          "ms": 2915,
+          "trigger": "Thought for 1 seconds"
+        }
+      ]
+    }
+  },
+  "H9": {
+    "conclusion": "支持",
+    "metrics": {
+      "progress": [
+        {
+          "step": 2
+        }
+      ],
+      "notices": 0,
+      "providerMetadata": {
+        "test": {
+          "signature": "x"
+        }
+      },
+      "providerOptions": {
+        "test": {
+          "signature": "x"
+        }
+      },
+      "mockProviderOptions": {
+        "test": {
+          "signature": "x"
+        }
+      }
+    }
+  }
+}
